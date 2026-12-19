@@ -70,16 +70,33 @@ figcaption{font-size:13.5px;color:var(--sub);text-align:center}
 .note{font-size:15px;color:#333;background:var(--soft);padding:10px 14px;border-radius:6px}
 .pn{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:15px}
 .persona{display:flex;gap:20px;align-items:flex-start;margin:22px 0;scroll-margin-top:70px}
-.persona img{width:280px;max-width:42%;border-radius:10px;border:1px solid var(--line)}
+.persona img{border-radius:10px;border:1px solid var(--line)}
+a.zoom{position:relative;display:block;width:280px;max-width:42%;flex:none;cursor:zoom-in}
+a.zoom img{width:100%;max-width:none;display:block}
+a.zoom .zh{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.7);color:#fff;font-size:13px;padding:2px 9px;border-radius:12px}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.88);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.lb[hidden]{display:none}
+.lb img{max-width:min(96vw,1100px);max-height:86vh;width:auto;height:auto;border-radius:8px;background:#fff;cursor:default}
+.lb p{color:#eee;font-size:14px;margin:10px 0 0;text-align:center}
+.lbx{position:absolute;top:12px;right:16px;font-size:30px;line-height:1;background:none;border:0;color:#fff;cursor:pointer;padding:6px 12px}
+.lbx:hover{background:none;color:#ccc}
+
 .persona h2{border:0;margin-top:0;padding-top:0}
 footer{border-top:1px solid var(--line);color:var(--sub);font-size:14px;padding:18px 24px 30px;text-align:center}
 footer p{margin:4px 0}footer .copy{color:#222;font-weight:500}
-@media (max-width:640px){body{font-size:16px}h1{font-size:27px}.chhead{flex-direction:column}.qr{display:none}.persona{flex-direction:column}.persona img{max-width:100%}main{padding:20px 16px 40px}}
+@media (max-width:640px){body{font-size:16px}h1{font-size:27px}.chhead{flex-direction:column}.qr{display:none}.persona{flex-direction:column}a.zoom{max-width:100%;width:100%}main{padding:20px 16px 40px}}
 @media print{header.top,footer,.noprint,.pn,.qr,button{display:none!important}main{max-width:none;padding:0}body{font-size:12pt}h2{break-after:avoid}table{break-inside:auto}tr{break-inside:avoid}a{color:#000;text-decoration:none}}
 </style>
 </head><body>
 <header class="top"><a class="brand" href="index.html"><span class="q">QUEST</span> 웹 부록</a><nav><a href="index.html">흐름도</a><a href="ch/01.html">장별 노트</a><a href="forms/index.html">양식</a><a href="personas.html" class=on>페르소나</a><a href="about.html">갱신 원칙</a></nav></header>
-<main><h1>다섯 AX 페르소나</h1><p class="lead">이 책의 장면은 다섯 산업의 다섯 사람이 번갈아 맡는다. 인물과 조직은 모두 가상이다.</p><section class="persona" id="hanjisu"><img src="assets/img/card-hanjisu.jpg" alt="한지수 페르소나 카드"><div><h2>한지수 <small>의료 · 관통 사례</small></h2><p>책 전체를 관통하는 사례다. 5장에서 첫 바퀴를 돌고 6~10장에서 같은 다섯 단계를 깊게 돈다. 에필로그의 마지막 회의도 한지수의 장면이다.</p></div></section><section class="persona" id="parkdohyun"><img src="assets/img/card-parkdohyun.jpg" alt="박도현 페르소나 카드"><div><h2>박도현 <small>제조</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section><section class="persona" id="yunseoyeon"><img src="assets/img/card-yunseoyeon.jpg" alt="윤서연 페르소나 카드"><div><h2>윤서연 <small>금융</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section><section class="persona" id="jungminho"><img src="assets/img/card-jungminho.jpg" alt="정민호 페르소나 카드"><div><h2>정민호 <small>유통·물류</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section><section class="persona" id="ohserin"><img src="assets/img/card-ohserin.jpg" alt="오세린 페르소나 카드"><div><h2>오세린 <small>콘텐츠·미디어</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section></main>
+<main><h1>다섯 AX 페르소나</h1><p class="lead">이 책의 장면은 다섯 산업의 다섯 사람이 번갈아 맡는다. 인물과 조직은 모두 가상이다.</p><section class="persona" id="hanjisu"><a class="zoom" href="assets/img/card-hanjisu.jpg" title="크게 보기"><img src="assets/img/card-hanjisu.jpg" alt="한지수 페르소나 카드"><span class="zh">크게 보기</span></a><div><h2>한지수 <small>의료 · 관통 사례</small></h2><p>책 전체를 관통하는 사례다. 5장에서 첫 바퀴를 돌고 6~10장에서 같은 다섯 단계를 깊게 돈다. 에필로그의 마지막 회의도 한지수의 장면이다.</p></div></section><section class="persona" id="parkdohyun"><a class="zoom" href="assets/img/card-parkdohyun.jpg" title="크게 보기"><img src="assets/img/card-parkdohyun.jpg" alt="박도현 페르소나 카드"><span class="zh">크게 보기</span></a><div><h2>박도현 <small>제조</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section><section class="persona" id="yunseoyeon"><a class="zoom" href="assets/img/card-yunseoyeon.jpg" title="크게 보기"><img src="assets/img/card-yunseoyeon.jpg" alt="윤서연 페르소나 카드"><span class="zh">크게 보기</span></a><div><h2>윤서연 <small>금융</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section><section class="persona" id="jungminho"><a class="zoom" href="assets/img/card-jungminho.jpg" title="크게 보기"><img src="assets/img/card-jungminho.jpg" alt="정민호 페르소나 카드"><span class="zh">크게 보기</span></a><div><h2>정민호 <small>유통·물류</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section><section class="persona" id="ohserin"><a class="zoom" href="assets/img/card-ohserin.jpg" title="크게 보기"><img src="assets/img/card-ohserin.jpg" alt="오세린 페르소나 카드"><span class="zh">크게 보기</span></a><div><h2>오세린 <small>콘텐츠·미디어</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section><div id="lb" class="lb" hidden role="dialog" aria-modal="true" aria-label="이미지 크게 보기"><button class="lbx" aria-label="닫기">×</button><img id="lbi" alt=""><p id="lbc"></p></div>
+<script>
+{const lb=document.getElementById('lb'),im=document.getElementById('lbi'),cap=document.getElementById('lbc');
+const close=()=>{lb.hidden=true;im.src='';document.body.style.overflow=''};
+document.querySelectorAll('a.zoom').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const i=a.querySelector('img');im.src=a.href;im.alt=i.alt;cap.textContent=i.alt+' · 바깥을 누르거나 Esc로 닫는다';lb.hidden=false;document.body.style.overflow='hidden';lb.querySelector('.lbx').focus()}));
+lb.addEventListener('click',e=>{if(e.target!==im)close()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!lb.hidden)close()});}
+</script></main>
 <footer><p class="copy">© 2026 한신대학교 AI∙SW대학 오석희 교수 · <a href="mailto:seokhee5@hs.ac.kr">seokhee5@hs.ac.kr</a> · All rights reserved.</p>
 <p>『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록 · 기준 시점 2026-12-19</p>
 <p>틀린 곳이나 달라진 절차를 발견하면 <a href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">날짜·도구·달라진 점</a>을 알려 주십시오. · <a href="https://github.com/seokhee5hs/QUEST" target="_blank" rel="noopener">GitHub</a></p></footer>
