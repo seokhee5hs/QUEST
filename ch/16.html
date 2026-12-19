@@ -6,7 +6,75 @@
 <meta name="description" content="AX의 세 깊이: 도구 대체 · 과정 재설계 · 질문 전환.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css">
+<style>
+:root{--ink:#111;--sub:#555;--line:#d6d6d6;--bg:#fff;--soft:#f4f4f2;--ac:#1f4e79;--acs:#e8eef5}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;font-size:17px;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--ac)}
+header.top{position:sticky;top:0;z-index:10;background:#111;color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:10px 24px}
+header.top a{color:#fff;text-decoration:none}
+.brand{font-weight:700;font-size:18px}.brand .q{font-weight:900;letter-spacing:.08em}
+header nav{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px}
+header nav a{opacity:.75}header nav a.on,header nav a:hover{opacity:1;text-decoration:underline}
+main{max-width:980px;margin:0 auto;padding:28px 24px 48px}
+h1{font-size:34px;line-height:1.3;margin:6px 0 10px;font-weight:900}
+h1 small,h2 small{font-weight:400;color:var(--sub);font-size:.6em;margin-left:6px}
+h2{font-size:23px;margin:40px 0 12px;padding-top:10px;border-top:2px solid var(--ink)}
+h3{font-size:19px;margin:28px 0 8px}
+.lead{font-size:19px;color:#222}
+.meta{color:var(--sub);font-size:14.5px}.center{text-align:center}
+.crumb{font-size:14px;color:var(--sub)}
+.hero{padding:10px 0 6px}
+.map{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:#fff;margin:14px 0 0;width:min(1440px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}
+.mapin{min-width:960px}.mapin svg{display:block;width:100%;height:auto}
+.mapin a.nd{cursor:pointer}.mapin a.nd:hover>*{opacity:.82}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);background:#fff;position:relative}
+.card:hover{border-color:var(--ink);background:var(--soft)}
+.card b{font-size:17px}.card span{font-size:14.5px;color:var(--sub)}
+.card .n{position:absolute;right:14px;top:10px;font-weight:900;font-size:22px;color:#bbb}
+.five ol{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.five li{display:flex;gap:12px;align-items:center;font-size:18px;padding:10px 14px;background:var(--soft);border-radius:8px}
+.stage{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:30px;padding:0 6px;border-radius:6px;background:#111;color:#fff;font-weight:900;font-size:15px;vertical-align:middle}
+.chhead{display:flex;gap:24px;justify-content:space-between;align-items:flex-start}
+.chno{font-weight:700;color:var(--sub);display:flex;gap:10px;align-items:center}
+.cq{border-left:4px solid var(--ink);padding:4px 14px;font-weight:500;background:var(--soft)}
+.qr{text-align:center;font-size:12px;color:var(--sub);flex:none}.qr img{width:112px;height:112px;display:block}
+.status{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14.5px;padding:12px 16px;border:1px solid var(--line);border-radius:8px;background:var(--soft);margin:18px 0}
+.badge{display:inline-block;background:#fff;border:1px solid #999;border-radius:20px;padding:0 9px;font-size:13px;margin-left:4px}
+.vn blockquote{margin:0 0 10px;padding:12px 16px;background:var(--acs);border-radius:8px;font-size:16px}
+table{border-collapse:collapse;width:100%;font-size:15.5px;margin:8px 0}
+th,td{border:1px solid #bbb;padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#ececec;font-weight:700}
+.tw{overflow-x:auto}
+table.form td{min-width:70px;height:2.4em}
+.prompt{border:1px solid var(--line);border-radius:8px;margin:12px 0;overflow:hidden}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#222;color:#fff;padding:6px 12px;font-size:14.5px;font-weight:500}
+.prompt pre{margin:0;padding:12px 14px;white-space:pre-wrap;font-family:inherit;font-size:15.5px;background:#fafafa}
+button,.btn{font:inherit;font-size:14px;border:1px solid #888;background:#fff;color:#111;border-radius:6px;padding:4px 12px;cursor:pointer;text-decoration:none;display:inline-block}
+.ph button{background:#444;color:#fff;border-color:#666}
+button:hover,.btn:hover{background:#111;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--ink);border-radius:20px;padding:4px 14px;text-decoration:none;color:var(--ink);font-size:15px}
+.chip:hover{background:#111;color:#fff}
+.keep p{font-size:20px;font-weight:700}
+.refs li{margin:4px 0}
+ul.check{list-style:none;padding-left:4px}
+.figs{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+img,svg{max-width:100%;height:auto}
+figure{margin:12px auto;max-width:860px}figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+figcaption{font-size:13.5px;color:var(--sub);text-align:center}
+.note{font-size:15px;color:#333;background:var(--soft);padding:10px 14px;border-radius:6px}
+.pn{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:15px}
+.persona{display:flex;gap:20px;align-items:flex-start;margin:22px 0;scroll-margin-top:70px}
+.persona img{width:280px;max-width:42%;border-radius:10px;border:1px solid var(--line)}
+.persona h2{border:0;margin-top:0;padding-top:0}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:14px;padding:18px 24px 30px;text-align:center}
+footer p{margin:4px 0}
+@media (max-width:640px){body{font-size:16px}h1{font-size:27px}.chhead{flex-direction:column}.qr{display:none}.persona{flex-direction:column}.persona img{max-width:100%}main{padding:20px 16px 40px}}
+@media print{header.top,footer,.noprint,.pn,.qr,button{display:none!important}main{max-width:none;padding:0}body{font-size:12pt}h2{break-after:avoid}table{break-inside:auto}tr{break-inside:avoid}a{color:#000;text-decoration:none}}
+</style>
 </head><body>
 <header class="top"><a class="brand" href="../index.html"><span class="q">QUEST</span> 웹 부록</a><nav><a href="../index.html">흐름도</a><a href="../ch/01.html" class=on>장별 노트</a><a href="../forms/index.html">양식</a><a href="../personas.html">페르소나</a><a href="../about.html">갱신 원칙</a></nav></header>
 <main><div class="crumb"><a href="../index.html">흐름도</a> · 5부. 적용 AX, 질문 방식의 전환</div>
@@ -31,7 +99,7 @@
 <section><h2>주의</h2><ul><li>생산성 연구의 수치를 다른 직무에 그대로 옮기지 않는다. 가져올 것은 구조다</li><li>평균 생산성 향상은 숙련자의 품질 하락이나 초보자의 학습 정체를 감출 수 있다(12장)</li><li>도구 기능은 제조사 발표·공식 문서·보도로 확인했다. 각 절차를 이 날짜에 직접 실행해 본 것은 아니므로 &#x27;실행 확인: 미확인&#x27;으로 표시한다(부록 E의 검증 원칙).</li></ul></section>
 <section class="keep"><h2>바뀌지 않는 것</h2><p>일하는 방식의 AX는 사람이 묻는 질문을 바꾸는 것에서 시작한다.</p></section>
 <section><h2>참고 링크</h2><ul class="refs"><li><a href="https://doi.org/10.1093/qje/qjae044" target="_blank" rel="noopener">Brynjolfsson 외 (2025), QJE</a></li><li><a href="https://doi.org/10.1287/orsc.2025.21838" target="_blank" rel="noopener">Dell&#x27;Acqua 외 (2026), Organization Science</a></li><li><a href="https://doi.org/10.1126/science.adh2586" target="_blank" rel="noopener">Noy &amp; Zhang (2023), Science</a></li></ul></section>
-<section><h2>본문 그림</h2><div class="figs"><figure><img loading="lazy" src="../assets/fig/fig16-1.png" alt="그림 16-1"><figcaption>그림 16-1 (본문 수록)</figcaption></figure><figure><img loading="lazy" src="../assets/fig/fig16-2.png" alt="그림 16-2"><figcaption>그림 16-2 (본문 수록)</figcaption></figure></div></section>
+<section><h2>본문 그림</h2><div class="figs"><figure><a href="../assets/fig/fig16-1.png" target="_blank" rel="noopener"><img style="max-width:100%;height:auto" src="../assets/fig/fig16-1.png" alt="그림 16-1"></a><figcaption>그림 16-1 (본문 수록) · 누르면 원본 크기로 연다</figcaption></figure><figure><a href="../assets/fig/fig16-2.png" target="_blank" rel="noopener"><img style="max-width:100%;height:auto" src="../assets/fig/fig16-2.png" alt="그림 16-2"></a><figcaption>그림 16-2 (본문 수록) · 누르면 원본 크기로 연다</figcaption></figure></div></section>
 <nav class="pn"><a href="15.html">← 15장 보정된 신뢰의 UX</a><a href="../index.html">흐름도</a><a href="17.html">17장 제품과 서비스의 AX →</a></nav></main>
 <footer><p>『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록 · 기준 시점 2026-12-19</p>
 <p>틀린 곳이나 달라진 절차를 발견하면 <a href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">날짜·도구·달라진 점</a>을 알려 주십시오. · <a href="https://github.com/seokhee5hs/QUEST" target="_blank" rel="noopener">GitHub</a></p></footer>

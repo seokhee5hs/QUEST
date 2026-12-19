@@ -6,7 +6,75 @@
 <meta name="description" content="『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록: 각 장 버전 노트와 양식">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+<style>
+:root{--ink:#111;--sub:#555;--line:#d6d6d6;--bg:#fff;--soft:#f4f4f2;--ac:#1f4e79;--acs:#e8eef5}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;font-size:17px;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--ac)}
+header.top{position:sticky;top:0;z-index:10;background:#111;color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:10px 24px}
+header.top a{color:#fff;text-decoration:none}
+.brand{font-weight:700;font-size:18px}.brand .q{font-weight:900;letter-spacing:.08em}
+header nav{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px}
+header nav a{opacity:.75}header nav a.on,header nav a:hover{opacity:1;text-decoration:underline}
+main{max-width:980px;margin:0 auto;padding:28px 24px 48px}
+h1{font-size:34px;line-height:1.3;margin:6px 0 10px;font-weight:900}
+h1 small,h2 small{font-weight:400;color:var(--sub);font-size:.6em;margin-left:6px}
+h2{font-size:23px;margin:40px 0 12px;padding-top:10px;border-top:2px solid var(--ink)}
+h3{font-size:19px;margin:28px 0 8px}
+.lead{font-size:19px;color:#222}
+.meta{color:var(--sub);font-size:14.5px}.center{text-align:center}
+.crumb{font-size:14px;color:var(--sub)}
+.hero{padding:10px 0 6px}
+.map{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:#fff;margin:14px 0 0;width:min(1440px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}
+.mapin{min-width:960px}.mapin svg{display:block;width:100%;height:auto}
+.mapin a.nd{cursor:pointer}.mapin a.nd:hover>*{opacity:.82}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);background:#fff;position:relative}
+.card:hover{border-color:var(--ink);background:var(--soft)}
+.card b{font-size:17px}.card span{font-size:14.5px;color:var(--sub)}
+.card .n{position:absolute;right:14px;top:10px;font-weight:900;font-size:22px;color:#bbb}
+.five ol{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.five li{display:flex;gap:12px;align-items:center;font-size:18px;padding:10px 14px;background:var(--soft);border-radius:8px}
+.stage{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:30px;padding:0 6px;border-radius:6px;background:#111;color:#fff;font-weight:900;font-size:15px;vertical-align:middle}
+.chhead{display:flex;gap:24px;justify-content:space-between;align-items:flex-start}
+.chno{font-weight:700;color:var(--sub);display:flex;gap:10px;align-items:center}
+.cq{border-left:4px solid var(--ink);padding:4px 14px;font-weight:500;background:var(--soft)}
+.qr{text-align:center;font-size:12px;color:var(--sub);flex:none}.qr img{width:112px;height:112px;display:block}
+.status{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14.5px;padding:12px 16px;border:1px solid var(--line);border-radius:8px;background:var(--soft);margin:18px 0}
+.badge{display:inline-block;background:#fff;border:1px solid #999;border-radius:20px;padding:0 9px;font-size:13px;margin-left:4px}
+.vn blockquote{margin:0 0 10px;padding:12px 16px;background:var(--acs);border-radius:8px;font-size:16px}
+table{border-collapse:collapse;width:100%;font-size:15.5px;margin:8px 0}
+th,td{border:1px solid #bbb;padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#ececec;font-weight:700}
+.tw{overflow-x:auto}
+table.form td{min-width:70px;height:2.4em}
+.prompt{border:1px solid var(--line);border-radius:8px;margin:12px 0;overflow:hidden}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#222;color:#fff;padding:6px 12px;font-size:14.5px;font-weight:500}
+.prompt pre{margin:0;padding:12px 14px;white-space:pre-wrap;font-family:inherit;font-size:15.5px;background:#fafafa}
+button,.btn{font:inherit;font-size:14px;border:1px solid #888;background:#fff;color:#111;border-radius:6px;padding:4px 12px;cursor:pointer;text-decoration:none;display:inline-block}
+.ph button{background:#444;color:#fff;border-color:#666}
+button:hover,.btn:hover{background:#111;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--ink);border-radius:20px;padding:4px 14px;text-decoration:none;color:var(--ink);font-size:15px}
+.chip:hover{background:#111;color:#fff}
+.keep p{font-size:20px;font-weight:700}
+.refs li{margin:4px 0}
+ul.check{list-style:none;padding-left:4px}
+.figs{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+img,svg{max-width:100%;height:auto}
+figure{margin:12px auto;max-width:860px}figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+figcaption{font-size:13.5px;color:var(--sub);text-align:center}
+.note{font-size:15px;color:#333;background:var(--soft);padding:10px 14px;border-radius:6px}
+.pn{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:15px}
+.persona{display:flex;gap:20px;align-items:flex-start;margin:22px 0;scroll-margin-top:70px}
+.persona img{width:280px;max-width:42%;border-radius:10px;border:1px solid var(--line)}
+.persona h2{border:0;margin-top:0;padding-top:0}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:14px;padding:18px 24px 30px;text-align:center}
+footer p{margin:4px 0}
+@media (max-width:640px){body{font-size:16px}h1{font-size:27px}.chhead{flex-direction:column}.qr{display:none}.persona{flex-direction:column}.persona img{max-width:100%}main{padding:20px 16px 40px}}
+@media print{header.top,footer,.noprint,.pn,.qr,button{display:none!important}main{max-width:none;padding:0}body{font-size:12pt}h2{break-after:avoid}table{break-inside:auto}tr{break-inside:avoid}a{color:#000;text-decoration:none}}
+</style>
 </head><body>
 <header class="top"><a class="brand" href="index.html"><span class="q">QUEST</span> 웹 부록</a><nav><a href="index.html">흐름도</a><a href="ch/01.html">장별 노트</a><a href="forms/index.html">양식</a><a href="personas.html" class=on>페르소나</a><a href="about.html">갱신 원칙</a></nav></header>
 <main><h1>다섯 AX 페르소나</h1><p class="lead">이 책의 장면은 다섯 산업의 다섯 사람이 번갈아 맡는다. 인물과 조직은 모두 가상이다.</p><section class="persona" id="hanjisu"><img src="assets/img/card-hanjisu.jpg" alt="한지수 페르소나 카드"><div><h2>한지수 <small>의료 · 관통 사례</small></h2><p>책 전체를 관통하는 사례다. 5장에서 첫 바퀴를 돌고 6~10장에서 같은 다섯 단계를 깊게 돈다. 에필로그의 마지막 회의도 한지수의 장면이다.</p></div></section><section class="persona" id="parkdohyun"><img src="assets/img/card-parkdohyun.jpg" alt="박도현 페르소나 카드"><div><h2>박도현 <small>제조</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section><section class="persona" id="yunseoyeon"><img src="assets/img/card-yunseoyeon.jpg" alt="윤서연 페르소나 카드"><div><h2>윤서연 <small>금융</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section><section class="persona" id="jungminho"><img src="assets/img/card-jungminho.jpg" alt="정민호 페르소나 카드"><div><h2>정민호 <small>유통·물류</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section><section class="persona" id="ohserin"><img src="assets/img/card-ohserin.jpg" alt="오세린 페르소나 카드"><div><h2>오세린 <small>콘텐츠·미디어</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section></main>
