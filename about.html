@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>갱신 원칙 — QUEST 웹 부록</title>
+<meta name="claude:search" content="『QUEST 문제해결법』 책의 웹 부록이다. 책 전체를 잇는 흐름도에서 각 장의 버전 노트로 들어가 도구별 절차, 복사해 쓰는 프롬프트, 인쇄용 양식을 본다. 흑백 위주의 책 부록형 문서 사이트다.">
+<meta name="description" content="『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록: 각 장 버전 노트와 양식">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<header class="top"><a class="brand" href="index.html"><span class="q">QUEST</span> 웹 부록</a><nav><a href="index.html">흐름도</a><a href="ch/01.html">장별 노트</a><a href="forms/index.html">양식</a><a href="personas.html">페르소나</a><a href="about.html" class=on>갱신 원칙</a></nav></header>
+<main><h1>갱신 원칙 <small>부록 E</small></h1>
+<section><h2>각 장 노트의 구성</h2><ol><li><b>기준 시점:</b> 마지막으로 확인한 날짜</li><li><b>본문 연결:</b> 이 노트가 받치는 본문의 실습과 양식</li><li><b>도구별 절차:</b> 같은 실습을 둘 이상의 도구로 보인다</li><li><b>본문과 달라진 점:</b> 책이 나온 뒤 바뀐 것</li><li><b>주의:</b> 절차가 실패하기 쉬운 곳</li><li><b>바뀌지 않는 것:</b> 도구가 바뀌어도 남는 원리 한 문장</li></ol></section>
+<section><h2>갱신 원칙</h2><ul><li>연 2회 정기 갱신한다. 절차가 작동하지 않게 되면 수시로 고친다</li><li>이전 판을 지우지 않는다. 모든 변경은 <a href="https://github.com/seokhee5hs/QUEST/commits/main" target="_blank" rel="noopener">저장소의 변경 이력</a>에 남는다</li><li>직접 실행해 확인하지 않은 절차는 '미확인'으로 표시한다. 현재 판의 도구별 절차는 공식 발표·문서·보도로 확인했으며 모두 '실행 확인: 미확인'이다</li><li>중립성: 특정 제품을 권하지 않는다. 실습은 둘 이상의 도구로 보인다</li><li>참고문헌과 수치는 원출처를 확인한 것만 싣는다</li></ul></section>
+<section id="report"><h2>독자 제보</h2><p>절차가 달라졌거나 틀린 곳을 발견하면 세 가지를 함께 알려 주십시오.</p><ol><li>날짜</li><li>도구와 요금제(예: 어느 회사의 어느 기능)</li><li>책·노트와 달랐던 점</li></ol><p><a class="btn" href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">GitHub 이슈로 제보하기</a></p></section>
+<section id="people"><h2>부록 F</h2><p>책의 부록 F에 해당하는 내용은 책을 따른다. 웹 부록에는 갱신이 필요한 항목만 싣는다.</p></section></main>
+<footer><p>『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록 · 기준 시점 2026-12-19</p>
+<p>틀린 곳이나 달라진 절차를 발견하면 <a href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">날짜·도구·달라진 점</a>을 알려 주십시오. · <a href="https://github.com/seokhee5hs/QUEST" target="_blank" rel="noopener">GitHub</a></p></footer>
+<script>
+document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',()=>{
+ const t=b.parentElement.querySelector('pre').innerText;
+ navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}).catch(()=>{b.textContent='선택해 복사하세요'});
+}));
+</script>
+</body></html>

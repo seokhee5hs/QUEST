@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다섯 AX 페르소나 — QUEST 웹 부록</title>
+<meta name="claude:search" content="『QUEST 문제해결법』 책의 웹 부록이다. 책 전체를 잇는 흐름도에서 각 장의 버전 노트로 들어가 도구별 절차, 복사해 쓰는 프롬프트, 인쇄용 양식을 본다. 흑백 위주의 책 부록형 문서 사이트다.">
+<meta name="description" content="『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록: 각 장 버전 노트와 양식">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<header class="top"><a class="brand" href="index.html"><span class="q">QUEST</span> 웹 부록</a><nav><a href="index.html">흐름도</a><a href="ch/01.html">장별 노트</a><a href="forms/index.html">양식</a><a href="personas.html" class=on>페르소나</a><a href="about.html">갱신 원칙</a></nav></header>
+<main><h1>다섯 AX 페르소나</h1><p class="lead">이 책의 장면은 다섯 산업의 다섯 사람이 번갈아 맡는다. 인물과 조직은 모두 가상이다.</p><section class="persona" id="hanjisu"><img src="assets/img/card-hanjisu.jpg" alt="한지수 페르소나 카드"><div><h2>한지수 <small>의료 · 관통 사례</small></h2><p>책 전체를 관통하는 사례다. 5장에서 첫 바퀴를 돌고 6~10장에서 같은 다섯 단계를 깊게 돈다. 에필로그의 마지막 회의도 한지수의 장면이다.</p></div></section><section class="persona" id="parkdohyun"><img src="assets/img/card-parkdohyun.jpg" alt="박도현 페르소나 카드"><div><h2>박도현 <small>제조</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section><section class="persona" id="yunseoyeon"><img src="assets/img/card-yunseoyeon.jpg" alt="윤서연 페르소나 카드"><div><h2>윤서연 <small>금융</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section><section class="persona" id="jungminho"><img src="assets/img/card-jungminho.jpg" alt="정민호 페르소나 카드"><div><h2>정민호 <small>유통·물류</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section><section class="persona" id="ohserin"><img src="assets/img/card-ohserin.jpg" alt="오세린 페르소나 카드"><div><h2>오세린 <small>콘텐츠·미디어</small></h2><p>장마다 번갈아 등장하며 자기 산업에서 같은 질문을 다르게 묻는다.</p></div></section></main>
+<footer><p>『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록 · 기준 시점 2026-12-19</p>
+<p>틀린 곳이나 달라진 절차를 발견하면 <a href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">날짜·도구·달라진 점</a>을 알려 주십시오. · <a href="https://github.com/seokhee5hs/QUEST" target="_blank" rel="noopener">GitHub</a></p></footer>
+<script>
+document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',()=>{
+ const t=b.parentElement.querySelector('pre').innerText;
+ navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}).catch(()=>{b.textContent='선택해 복사하세요'});
+}));
+</script>
+</body></html>
