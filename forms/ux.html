@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>보정된 신뢰 UX 점검표 — QUEST 웹 부록</title>
+<meta name="claude:search" content="『QUEST 문제해결법』 책의 웹 부록이다. 책 전체를 잇는 흐름도에서 각 장의 버전 노트로 들어가 도구별 절차, 복사해 쓰는 프롬프트, 인쇄용 양식을 본다. 흑백 위주의 책 부록형 문서 사이트다.">
+<meta name="description" content="『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록: 각 장 버전 노트와 양식">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="top"><a class="brand" href="../index.html"><span class="q">QUEST</span> 웹 부록</a><nav><a href="../index.html">흐름도</a><a href="../ch/01.html">장별 노트</a><a href="../forms/index.html" class=on>양식</a><a href="../personas.html">페르소나</a><a href="../about.html">갱신 원칙</a></nav></header>
+<main><div class="crumb"><a href="index.html">양식</a> · 관련 장 <a href="../ch/15.html">15장</a></div>
+<h1>보정된 신뢰 UX 점검표</h1>
+<div class="tools noprint"><button onclick="window.print()">인쇄 / PDF로 저장</button> <a class="btn" href="../assets/dl/ux.md" download>마크다운 내려받기 (.md)</a></div>
+<p class="meta">기준 시점 2026-12-19 · 빈칸은 직접 채운다. 마크다운 파일은 문서·화이트보드 도구에 붙여 넣어 쓸 수 있다.</p>
+<p>각 질문에 &#x27;아니오&#x27;가 나오면 오른쪽 칸의 위험이 생기기 쉽다.</p>
+<div class="tw"><table class="form"><tr><th>원칙</th><th>점검 질문</th><th>&#x27;아니오&#x27;일 때의 위험</th><th>예/아니오</th></tr><tr><td>불확실성</td><td>예측·판단의 불확실성이 화면에 드러나는가</td><td>과신 후 불신</td><td>&nbsp;</td></tr><tr><td>불확실성</td><td>시스템이 답할 수 없는 상태가 설계되어 있는가</td><td>억지 답, 할루시네이션</td><td>&nbsp;</td></tr><tr><td>불확실성</td><td>확신 표시가 실제 정확도와 맞는지 확인했는가</td><td>표시 자체가 오해를 부른다</td><td>&nbsp;</td></tr><tr><td>출처</td><td>주장 단위로 원문에 한 번에 닿는가</td><td>출처 링크가 확인한 느낌만 준다</td><td>&nbsp;</td></tr><tr><td>출처</td><td>출처가 없는 주장을 표시하는가</td><td>출처 없는 말이 출처 있는 말과 섞인다</td><td>&nbsp;</td></tr><tr><td>마찰</td><td>피해가 큰 지점에 확인 단계가 있는가</td><td>되돌릴 수 없는 오류</td><td>&nbsp;</td></tr><tr><td>마찰</td><td>피해가 작은 지점에서 마찰을 줄였는가</td><td>확인 창에 대한 습관적 무시</td><td>&nbsp;</td></tr><tr><td>되묻기</td><td>모호하거나 전제가 의심스러울 때 AI가 먼저 묻는가</td><td>틀린 전제 위의 그럴듯한 답</td><td>&nbsp;</td></tr><tr><td>바로잡기</td><td>사용자가 오류를 쉽게 고치고 알릴 수 있는가</td><td>사용자의 보정이 멈춘다</td><td>&nbsp;</td></tr><tr><td>바로잡기</td><td>시스템이 잘하는 일과 못하는 일을 안내하는가</td><td>모든 일에 같은 정도로 믿는다</td><td>&nbsp;</td></tr></table></div>
+<p class="note">보정은 설계안이 아니라 사용자 행동으로 확인한다. 틀린 답의 수용률과 맞는 답의 거부율을 함께 본다.</p></main>
+<footer><p>『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록 · 기준 시점 2026-12-19</p>
+<p>틀린 곳이나 달라진 절차를 발견하면 <a href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">날짜·도구·달라진 점</a>을 알려 주십시오. · <a href="https://github.com/seokhee5hs/QUEST" target="_blank" rel="noopener">GitHub</a></p></footer>
+<script>
+document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',()=>{
+ const t=b.parentElement.querySelector('pre').innerText;
+ navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}).catch(()=>{b.textContent='선택해 복사하세요'});
+}));
+</script>
+</body></html>

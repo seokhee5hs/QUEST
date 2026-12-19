@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13장 할루시네이션의 구조 — QUEST 웹 부록</title>
+<meta name="claude:search" content="『QUEST 문제해결법』 책의 웹 부록이다. 책 전체를 잇는 흐름도에서 각 장의 버전 노트로 들어가 도구별 절차, 복사해 쓰는 프롬프트, 인쇄용 양식을 본다. 흑백 위주의 책 부록형 문서 사이트다.">
+<meta name="description" content="날조·왜곡·맥락 이탈·전제 수용. 위험 지도와 다섯 원칙.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="top"><a class="brand" href="../index.html"><span class="q">QUEST</span> 웹 부록</a><nav><a href="../index.html">흐름도</a><a href="../ch/01.html" class=on>장별 노트</a><a href="../forms/index.html">양식</a><a href="../personas.html">페르소나</a><a href="../about.html">갱신 원칙</a></nav></header>
+<main><div class="crumb"><a href="../index.html">흐름도</a> · 4부. 신뢰 불확실성과 함께 일하기</div>
+<div class="chhead"><div><div class="chno">13장 <span class="stage sS">S</span></div><h1>할루시네이션의 구조</h1><p class="lead">날조·왜곡·맥락 이탈·전제 수용. 위험 지도와 다섯 원칙.</p></div>
+<div class="qr"><img src="../assets/qr/ch13.png" alt="이 페이지의 QR 코드"><span>이 페이지</span></div></div>
+<div class="status"><div><b>기준 시점</b> 2026-12-19</div><div><b>도구별 절차</b> 공식 발표·문서로 확인 <span class="badge">실행 확인: 미확인</span></div><div><b>중립성</b> 같은 실습을 둘 이상의 도구로 보인다</div></div>
+<section class="vn"><h2>책의 버전 노트</h2><blockquote>지금 쓰이는 모델의 할루시네이션 평가 지표 현황, 검색 결합 AI의 출처 표시 방식, &#x27;모른다&#x27;와 확신 수준을 요청하는 프롬프트의 모델별 효과는 웹 부록에서 갱신한다.</blockquote><p><b>본문 연결</b> 13장의 오류 네 유형과 위험 지도</p></section>
+<section><h2>할루시네이션 평가 지표 현황</h2><p>모델의 '할루시네이션 비율'은 하나의 숫자가 아니다. 무엇을 재는지가 지표마다 다르므로, 수치를 볼 때 <b>어떤 과제의 오류인가</b>를 먼저 확인한다.</p>
+<table><tr><th>지표</th><th>재는 것</th><th>13장의 유형과의 관계</th></tr>
+<tr><td>SimpleQA (OpenAI, 2024)</td><td>짧은 사실 질문 4,326개에 대한 정답률과 '모른다' 응답</td><td>기억에 의존한 날조</td></tr>
+<tr><td>Vectara 할루시네이션 리더보드(HHEM)</td><td>주어진 문서를 요약할 때 문서에 없는 내용을 넣는 비율</td><td>맥락 이탈·왜곡</td></tr>
+<tr><td>FACTS Grounding (Google DeepMind)</td><td>제공된 긴 문서에 근거해 답하는 충실도</td><td>맥락 이탈·왜곡</td></tr></table>
+<p>요약 과제에서 낮은 오류율이 기억에 의존한 질문에서도 낮다는 뜻은 아니다. 13장이 인용한 칼라이 등(2025)은 평가 체계가 '모른다'보다 추측을 보상하면 할루시네이션이 남는다고 분석했다.</p></section><section><h2>검색 결합 AI의 출처 표시 방식</h2><p>출처 표시는 대체로 세 형태다: 문장 끝의 번호 각주, 답 끝의 출처 목록, 본문 옆의 출처 카드. 어느 형태든 <b>링크가 있다는 것과 주장이 원문에 있다는 것은 다르다</b>. 확인 절차는 <a href="14.html">14장</a> 노트의 검증 다섯 요소를 따른다.</p></section><section><h2>&#x27;모른다&#x27;와 확신 수준 요청의 효과</h2><p>'확실하지 않으면 모른다고 답하라'와 '확신 수준을 함께 표시하라'는 요청은 많은 모델에서 확인할 부분을 드러내는 데 도움이 된다. 그러나 효과는 모델과 과제에 따라 다르고, 모델이 말하는 확신이 실제 정확도와 맞지 않을 수 있다(15장의 보정 문제). 이 노트는 모델별 효과를 직접 실험하지 않았다(실행 확인: 미확인). 아래 프롬프트로 자기 업무의 질문 열 개 정도를 시험해 보고, 확신 '높음'으로 표시된 답의 실제 정답률을 기록해 두기를 권한다.</p></section>
+<section><h2>복사해 쓰는 프롬프트</h2><p class="meta">ChatGPT(OpenAI), Claude(Anthropic), Gemini(Google), Microsoft Copilot 등 어느 대화형 AI에도 그대로 쓸 수 있게 썼다. [ ] 안을 바꿔 쓴다.</p><div class="prompt"><div class="ph">모름 허용 + 확신 표시<button class="copy">복사</button></div><pre>확실하지 않은 내용은 추측하지 말고 &#x27;확인 필요&#x27;라고 답해 줘. 각 사실 주장 끝에 확신 수준을 [높음/보통/낮음]으로 표시하고, [높음]인 주장에는 그렇게 판단한 근거를 한 줄로 적어 줘.</pre></div><div class="prompt"><div class="ph">전제 점검<button class="copy">복사</button></div><pre>내 질문에 틀렸을 수 있는 전제가 들어 있는지 먼저 확인해 줘. 있다면 답하기 전에 그 전제를 지적해 줘.
+질문: [여기에]</pre></div><div class="prompt"><div class="ph">출처 존재 확인용<button class="copy">복사</button></div><pre>방금 답에서 인용한 논문·보고서·법령을 목록으로 만들어 줘. 각 항목에 저자, 연도, 제목, 발행처, DOI나 URL을 적고, 네가 정확한 서지 정보를 확신하지 못하는 항목은 [서지 불확실]로 표시해 줘.</pre></div></section>
+
+<section><h2>본문과 달라진 점</h2><p>첫 판(기준 시점 2026-12-19)이다. 이후 갱신에서 달라진 점을 이곳에 날짜와 함께 남긴다.</p></section>
+<section><h2>주의</h2><ul><li>리더보드 순위는 측정 과제가 다르면 서로 일치하지 않는다. 한 지표의 순위로 모델 전체를 판단하지 않는다</li><li>드문 대상(덜 알려진 사람·기관·지역)에 대한 서술은 오류가 더 잦다. 1차 자료로 확인한다</li><li>도구 기능은 제조사 발표·공식 문서·보도로 확인했다. 각 절차를 이 날짜에 직접 실행해 본 것은 아니므로 &#x27;실행 확인: 미확인&#x27;으로 표시한다(부록 E의 검증 원칙).</li></ul></section>
+<section class="keep"><h2>바뀌지 않는 것</h2><p>AI가 모른다고 말하지 않는 것은 모르는 것이 없어서가 아니다.</p></section>
+<section><h2>참고 링크</h2><ul class="refs"><li><a href="https://openai.com/index/introducing-simpleqa/" target="_blank" rel="noopener">OpenAI — Introducing SimpleQA (2024)</a></li><li><a href="https://github.com/vectara/hallucination-leaderboard" target="_blank" rel="noopener">Vectara hallucination leaderboard (GitHub)</a></li><li><a href="https://arxiv.org/abs/2509.04664" target="_blank" rel="noopener">Kalai 외 (2025), Why language models hallucinate, arXiv:2509.04664</a></li></ul></section>
+<section><h2>본문 그림</h2><div class="figs"><figure><img loading="lazy" src="../assets/fig/fig13-1.png" alt="그림 13-1"><figcaption>그림 13-1 (본문 수록)</figcaption></figure><figure><img loading="lazy" src="../assets/fig/fig13-2.png" alt="그림 13-2"><figcaption>그림 13-2 (본문 수록)</figcaption></figure></div></section>
+<nav class="pn"><a href="12.html">← 12장 데이터에게 질문하기</a><a href="../index.html">흐름도</a><a href="14.html">14장 검증 프로토콜 →</a></nav></main>
+<footer><p>『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록 · 기준 시점 2026-12-19</p>
+<p>틀린 곳이나 달라진 절차를 발견하면 <a href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">날짜·도구·달라진 점</a>을 알려 주십시오. · <a href="https://github.com/seokhee5hs/QUEST" target="_blank" rel="noopener">GitHub</a></p></footer>
+<script>
+document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',()=>{
+ const t=b.parentElement.querySelector('pre').innerText;
+ navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}).catch(()=>{b.textContent='선택해 복사하세요'});
+}));
+</script>
+</body></html>

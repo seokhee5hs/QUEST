@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12장 데이터에게 질문하기 — QUEST 웹 부록</title>
+<meta name="claude:search" content="『QUEST 문제해결법』 책의 웹 부록이다. 책 전체를 잇는 흐름도에서 각 장의 버전 노트로 들어가 도구별 절차, 복사해 쓰는 프롬프트, 인쇄용 양식을 본다. 흑백 위주의 책 부록형 문서 사이트다.">
+<meta name="description" content="데이터의 출생, 집계의 함정, 갈림길의 정원. 데이터 질문 카드와 분석 점검표.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="top"><a class="brand" href="../index.html"><span class="q">QUEST</span> 웹 부록</a><nav><a href="../index.html">흐름도</a><a href="../ch/01.html" class=on>장별 노트</a><a href="../forms/index.html">양식</a><a href="../personas.html">페르소나</a><a href="../about.html">갱신 원칙</a></nav></header>
+<main><div class="crumb"><a href="../index.html">흐름도</a> · 3부. 사고 도구 보이게 생각하기</div>
+<div class="chhead"><div><div class="chno">12장 <span class="stage">U·S</span></div><h1>데이터에게 질문하기</h1><p class="lead">데이터의 출생, 집계의 함정, 갈림길의 정원. 데이터 질문 카드와 분석 점검표.</p><p class="cq">이 데이터는 무엇을 묻기 위해 모은 것이고, 무엇은 물을 수 없는가?</p></div>
+<div class="qr"><img src="../assets/qr/ch12.png" alt="이 페이지의 QR 코드"><span>이 페이지</span></div></div>
+<div class="status"><div><b>기준 시점</b> 2026-12-19</div><div><b>도구별 절차</b> 공식 발표·문서로 확인 <span class="badge">실행 확인: 미확인</span></div><div><b>중립성</b> 같은 실습을 둘 이상의 도구로 보인다</div></div>
+<section class="vn"><h2>책의 버전 노트</h2><blockquote>지금 쓰이는 AI 데이터 분석 도구의 계산 방식(코드 실행 여부, 처리 가능한 데이터 규모), 분석 과정과 코드를 확인하는 방법, 분석 점검표를 요청하는 프롬프트 예시는 웹 부록에서 갱신한다.</blockquote><p><b>본문 연결</b> 12장의 데이터 질문 카드와 분석 점검표(범위·변환·단위·순서·직접 확인)</p></section>
+<section><h2>계산 방식: 코드를 실행하는가, 읽고 요약하는가</h2><p>AI 분석 도구가 숫자를 내는 방식은 크게 둘이다.</p>
+<table><tr><th>방식</th><th>특징</th><th>확인 방법</th></tr>
+<tr><td><b>코드 실행형</b></td><td>파일을 받아 Python 등의 코드를 작성·실행해 계산한다. 대화형 AI의 데이터 분석·코드 실행 기능, 노트북 환경의 AI 보조가 여기에 속한다</td><td>실행한 코드와 출력을 보여 달라고 하면 보여 준다. 행 수를 출력하게 한다</td></tr>
+<tr><td><b>읽기·요약형</b></td><td>표를 텍스트로 읽고 요약한다. 계산처럼 보여도 실제 계산이 아닐 수 있다</td><td>코드를 보여 주지 못하거나, 같은 질문에 숫자가 매번 조금씩 다르다</td></tr></table>
+<p>처리 가능한 데이터 규모(파일 크기, 행 수)는 도구와 요금제마다 다르고 자주 바뀐다. 큰 파일은 일부만 읽고 답하는 경우가 있으므로 <b>분석에 쓴 행 수</b>를 항상 확인한다.</p></section><section><h2>분석 과정과 코드를 확인하는 방법</h2><ol><li>분석 전에 원자료의 행 수, 기간, 열 목록을 직접 적어 둔다</li>
+<li>AI에게 '분석에 쓴 코드 전체와 각 단계의 행 수'를 요구한다</li>
+<li>코드에서 <b>행을 빼는 줄</b>(필터, 결측 제거, 중복 제거)을 찾아 그 이유를 묻는다</li>
+<li>원자료에서 다섯 건 이상을 골라 결과와 직접 대조한다</li>
+<li>중요한 결론은 다른 사람이 같은 코드를 다시 실행해 같은 숫자가 나오는지 본다</li></ol></section>
+<section><h2>복사해 쓰는 프롬프트</h2><p class="meta">ChatGPT(OpenAI), Claude(Anthropic), Gemini(Google), Microsoft Copilot 등 어느 대화형 AI에도 그대로 쓸 수 있게 썼다. [ ] 안을 바꿔 쓴다.</p><div class="prompt"><div class="ph">분석 점검표 요청<button class="copy">복사</button></div><pre>방금 분석에 대해 다음 다섯 가지를 답해 줘. 1) 범위: 사용한 행 수와 기간, 원자료와 같은가 2) 변환: 뺀 행, 바꾼 값, 채운 결측치와 그 이유 3) 단위: 결론을 뒤집을 수 있는 하위 집단 분석 제안 두 가지 4) 순서: 이 분석은 내가 처음 던진 질문의 답인가, 결과를 보고 바꾼 탐색인가 5) 직접 확인: 내가 원자료에서 대조해 볼 만한 사례 다섯 건.</pre></div><div class="prompt"><div class="ph">질문을 먼저 주고 시각화 요청<button class="copy">복사</button></div><pre>이 데이터로 &#x27;[질문]&#x27;을 확인하고 싶다. 이 질문에 맞는 시각화를 제안하고, 이 데이터로는 답할 수 없는 부분을 함께 알려 줘.</pre></div><div class="prompt"><div class="ph">데이터의 출생 묻기<button class="copy">복사</button></div><pre>이 데이터의 열 이름과 값만 보고 추측할 수 있는 것: 누가, 어떤 목적으로, 어떤 시점부터 어디까지를 기록한 데이터로 보이는가? 그리고 이 방식으로는 기록되지 않았을 사람이나 구간은 무엇인가? 추측임을 표시해 줘.</pre></div></section>
+<section><h2>양식</h2><div class="chips"><a class="chip" href="../forms/data.html">데이터 질문 카드와 분석 점검표</a></div></section>
+<section><h2>본문과 달라진 점</h2><p>첫 판(기준 시점 2026-12-19)이다. 이후 갱신에서 달라진 점을 이곳에 날짜와 함께 남긴다.</p></section>
+<section><h2>주의</h2><ul><li>하위 집단으로 잘게 나눌수록 우연한 차이가 의미 있어 보인다. 나눌 축은 데이터를 보기 전에 현장 지식으로 정한다</li><li>의사결정의 근거가 되는 분석은 데이터 전문가의 검토를 거친다</li><li>도구 기능은 제조사 발표·공식 문서·보도로 확인했다. 각 절차를 이 날짜에 직접 실행해 본 것은 아니므로 &#x27;실행 확인: 미확인&#x27;으로 표시한다(부록 E의 검증 원칙).</li></ul></section>
+<section class="keep"><h2>바뀌지 않는 것</h2><p>데이터는 그것을 만든 질문의 흔적을 품고 있다.</p></section>
+
+<section><h2>본문 그림</h2><div class="figs"><figure><img loading="lazy" src="../assets/fig/fig12-1.png" alt="그림 12-1"><figcaption>그림 12-1 (본문 수록)</figcaption></figure><figure><img loading="lazy" src="../assets/fig/fig12-2.png" alt="그림 12-2"><figcaption>그림 12-2 (본문 수록)</figcaption></figure></div></section>
+<nav class="pn"><a href="11.html">← 11장 외재화</a><a href="../index.html">흐름도</a><a href="13.html">13장 할루시네이션의 구조 →</a></nav></main>
+<footer><p>『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록 · 기준 시점 2026-12-19</p>
+<p>틀린 곳이나 달라진 절차를 발견하면 <a href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">날짜·도구·달라진 점</a>을 알려 주십시오. · <a href="https://github.com/seokhee5hs/QUEST" target="_blank" rel="noopener">GitHub</a></p></footer>
+<script>
+document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',()=>{
+ const t=b.parentElement.querySelector('pre').innerText;
+ navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}).catch(()=>{b.textContent='선택해 복사하세요'});
+}));
+</script>
+</body></html>

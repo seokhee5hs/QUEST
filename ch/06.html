@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6장 Q: 문제 정식화 — QUEST 웹 부록</title>
+<meta name="claude:search" content="『QUEST 문제해결법』 책의 웹 부록이다. 책 전체를 잇는 흐름도에서 각 장의 버전 노트로 들어가 도구별 절차, 복사해 쓰는 프롬프트, 인쇄용 양식을 본다. 흑백 위주의 책 부록형 문서 사이트다.">
+<meta name="description" content="해법이 섞이지 않은 문제 진술. 질문 지도와 질문 품질 루브릭.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="top"><a class="brand" href="../index.html"><span class="q">QUEST</span> 웹 부록</a><nav><a href="../index.html">흐름도</a><a href="../ch/01.html" class=on>장별 노트</a><a href="../forms/index.html">양식</a><a href="../personas.html">페르소나</a><a href="../about.html">갱신 원칙</a></nav></header>
+<main><div class="crumb"><a href="../index.html">흐름도</a> · 2부. 방법 QUEST</div>
+<div class="chhead"><div><div class="chno">6장 <span class="stage sQ">Q</span></div><h1>Q: 문제 정식화</h1><p class="lead">해법이 섞이지 않은 문제 진술. 질문 지도와 질문 품질 루브릭.</p></div>
+<div class="qr"><img src="../assets/qr/ch06.png" alt="이 페이지의 QR 코드"><span>이 페이지</span></div></div>
+<div class="status"><div><b>기준 시점</b> 2026-12-19</div><div><b>도구별 절차</b> 공식 발표·문서로 확인 <span class="badge">실행 확인: 미확인</span></div><div><b>중립성</b> 같은 실습을 둘 이상의 도구로 보인다</div></div>
+<section class="vn"><h2>책의 버전 노트</h2><blockquote>현재 AI 도구에서 해체자·반례 생성기·관점 전환기·질문자 역할을 설정하는 방법과 예시, 질문 지도를 그리는 디지털 도구는 웹 부록에서 갱신한다.</blockquote><p><b>본문 연결</b> 6장의 네 역할과 질문 지도, 부록 B의 질문 품질 루브릭</p></section>
+<section><h2>네 역할 설정하기</h2><p>역할은 대화 첫 메시지에 넣는 것이 가장 간단하다. 같은 역할을 자주 쓰면 프로젝트 지침으로 옮긴다. 아래 프롬프트를 그대로 복사해 쓴다.</p></section><section><h2>질문 지도를 그리는 디지털 도구</h2><ul>
+<li><b>협업 화이트보드:</b> Miro, FigJam 등. 팀이 함께 포스트잇을 옮기며 그릴 때</li>
+<li><b>손그림 느낌의 무료 도구:</b> Excalidraw. 거친 사고용 그림에 맞다(11장)</li>
+<li><b>글로 그리는 도구:</b> Mermaid의 mindmap 문법. AI에게 초안을 만들게 하고 직접 고치기 쉽다</li>
+</ul>
+<p>질문마다 상태(열림·답함·버림·바뀜)를 색이나 기호로 표시하고, 버린 질문은 지우지 않고 흐리게 남긴다(11장).</p></section>
+<section><h2>복사해 쓰는 프롬프트</h2><p class="meta">ChatGPT(OpenAI), Claude(Anthropic), Gemini(Google), Microsoft Copilot 등 어느 대화형 AI에도 그대로 쓸 수 있게 썼다. [ ] 안을 바꿔 쓴다.</p><div class="prompt"><div class="ph">해체자<button class="copy">복사</button></div><pre>내 문제 진술을 단어 단위로 해체해 줘. 해법이나 원인이 미리 들어 있는 단어, 범위가 모호한 단어, 확인되지 않은 가정을 담은 단어를 표시하고 각각 왜 문제인지 한 줄로 설명해 줘.
+문제 진술: [여기에]</pre></div><div class="prompt"><div class="ph">반례 생성기<button class="copy">복사</button></div><pre>이 문제 진술이 틀렸음을 보여 줄 수 있는 현실의 사례나 상황을 다섯 가지 상상해 줘. 각 반례가 진술의 어느 부분을 흔드는지 표시해 줘.</pre></div><div class="prompt"><div class="ph">관점 전환기<button class="copy">복사</button></div><pre>이 문제를 [이해관계자 A], [이해관계자 B], [가장 목소리가 작은 사람]의 관점에서 각각 한 문장으로 다시 써 줘.</pre></div><div class="prompt"><div class="ph">질문자<button class="copy">복사</button></div><pre>내 문제에 바로 답하지 말고, 질문 품질 루브릭의 여섯 기준(해법 중립성, 범위, 가정 노출, 성공 기준, 이해관계자, 실행 가능성) 가운데 가장 약해 보이는 기준 하나에 대해 나에게 질문해 줘.</pre></div><div class="prompt"><div class="ph">질문 지도 초안(Mermaid)<button class="copy">복사</button></div><pre>아래 핵심 질문을 가운데 두고 하위 질문과 선행 질문을 Mermaid mindmap 문법으로 그려 줘. 확인되지 않은 가정에 기대는 질문에는 끝에 (?)를 붙여 줘.
+핵심 질문: [여기에]</pre></div></section>
+<section><h2>양식</h2><div class="chips"><a class="chip" href="../forms/B.html">부록 B. 질문 품질 루브릭</a></div></section>
+<section><h2>본문과 달라진 점</h2><p>첫 판(기준 시점 2026-12-19)이다. 이후 갱신에서 달라진 점을 이곳에 날짜와 함께 남긴다.</p></section>
+<section><h2>주의</h2><ul><li>AI가 제안한 재정의 후보 가운데 무엇을 고를지는 가치의 문제다. 선택은 사람이 한다</li><li>질문 지도를 AI가 그리게 하면 보고용 그림이 된다. 초판은 직접 그린다(11장)</li><li>도구 기능은 제조사 발표·공식 문서·보도로 확인했다. 각 절차를 이 날짜에 직접 실행해 본 것은 아니므로 &#x27;실행 확인: 미확인&#x27;으로 표시한다(부록 E의 검증 원칙).</li></ul></section>
+<section class="keep"><h2>바뀌지 않는 것</h2><p>첫 질문은 대개 해결책을 품고 있다.</p></section>
+
+
+<nav class="pn"><a href="05.html">← 5장 QUEST 개관</a><a href="../index.html">흐름도</a><a href="07.html">7장 U: 맥락 구성 →</a></nav></main>
+<footer><p>『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록 · 기준 시점 2026-12-19</p>
+<p>틀린 곳이나 달라진 절차를 발견하면 <a href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">날짜·도구·달라진 점</a>을 알려 주십시오. · <a href="https://github.com/seokhee5hs/QUEST" target="_blank" rel="noopener">GitHub</a></p></footer>
+<script>
+document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',()=>{
+ const t=b.parentElement.querySelector('pre').innerText;
+ navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}).catch(()=>{b.textContent='선택해 복사하세요'});
+}));
+</script>
+</body></html>

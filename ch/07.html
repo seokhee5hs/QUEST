@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7장 U: 맥락 구성 — QUEST 웹 부록</title>
+<meta name="claude:search" content="『QUEST 문제해결법』 책의 웹 부록이다. 책 전체를 잇는 흐름도에서 각 장의 버전 노트로 들어가 도구별 절차, 복사해 쓰는 프롬프트, 인쇄용 양식을 본다. 흑백 위주의 책 부록형 문서 사이트다.">
+<meta name="description" content="확인된 것과 추측을 다섯 근거로 가르고, 맥락 팩을 만든다.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="top"><a class="brand" href="../index.html"><span class="q">QUEST</span> 웹 부록</a><nav><a href="../index.html">흐름도</a><a href="../ch/01.html" class=on>장별 노트</a><a href="../forms/index.html">양식</a><a href="../personas.html">페르소나</a><a href="../about.html">갱신 원칙</a></nav></header>
+<main><div class="crumb"><a href="../index.html">흐름도</a> · 2부. 방법 QUEST</div>
+<div class="chhead"><div><div class="chno">7장 <span class="stage sU">U</span></div><h1>U: 맥락 구성</h1><p class="lead">확인된 것과 추측을 다섯 근거로 가르고, 맥락 팩을 만든다.</p><p class="cq">무엇이 확인된 것이고 무엇이 추측인가? 그리고 사람과 AI는 그중 무엇을 공유해야 하는가?</p></div>
+<div class="qr"><img src="../assets/qr/ch07.png" alt="이 페이지의 QR 코드"><span>이 페이지</span></div></div>
+<div class="status"><div><b>기준 시점</b> 2026-12-19</div><div><b>도구별 절차</b> 공식 발표·문서로 확인 <span class="badge">실행 확인: 미확인</span></div><div><b>중립성</b> 같은 실습을 둘 이상의 도구로 보인다</div></div>
+<section class="vn"><h2>책의 버전 노트</h2><blockquote>현재 AI 도구에 맥락 팩을 연결하는 방법(프로젝트 폴더, 지식 문서, 기억 기능 등), 기관별 AI 자료 입력 규정의 예, 개인정보 가명화 도구는 웹 부록에서 갱신한다.</blockquote><p><b>본문 연결</b> 7장의 맥락 팩(여섯 부분)과 범주 되찾기·역방향 확인·빠진 목소리 점검</p></section>
+<section><h2>맥락 팩을 AI에 연결하는 세 방법</h2><table><tr><th>방법</th><th>장점</th><th>주의</th></tr>
+<tr><td><b>프로젝트·작업 공간</b>(지식 문서로 올리기)</td><td>같은 맥락을 여러 대화에서 공유한다. 팀과 공유할 수 있는 도구도 있다</td><td>오래된 버전이 남아 답을 흐린다. 파일 이름에 날짜를 넣고 낡은 버전은 내린다</td></tr>
+<tr><td><b>대화마다 붙여 넣기</b></td><td>무엇을 줬는지 가장 분명하다</td><td>대화가 길어지면 앞부분이 덜 반영될 수 있다</td></tr>
+<tr><td><b>기억(메모리) 기능</b></td><td>설정 없이 이어진다</td><td>무엇이 기억되었는지 보이지 않으면 맥락 팩의 '근거 표시' 원칙과 어긋난다. 업무 맥락은 기억보다 프로젝트에 둔다</td></tr></table>
+<p>어느 방법이든 맥락 팩의 모든 항목에 [관찰]·[기록]·[진술]·[추론]·[AI 생성] 표시와 날짜를 붙여 올린다.</p></section><section><h2>기관별 AI 자료 입력 규정의 예</h2><p>특정 기관의 규정을 그대로 옮기지 않고, 여러 기관 규정에 공통으로 나타나는 항목을 점검표로 정리했다. 소속 기관의 실제 규정이 우선한다.</p>
+<ul>
+<li>입력 금지 자료: 개인정보, 민감정보(건강·금융 등), 영업비밀, 미공개 연구 자료, 계약상 비밀유지 자료</li>
+<li>허용 도구 목록: 기관이 계약한 도구(데이터를 학습에 쓰지 않는 조건 등)만 쓰게 하는가</li>
+<li>가명 처리 기준: 어느 수준까지 지우거나 바꾸면 입력할 수 있는가</li>
+<li>결과물 표시: AI가 만든 부분을 표시해야 하는가(<a href="08.html">8장</a>)</li>
+<li>책임자: 규정의 해석을 누구에게 묻는가</li>
+</ul></section><section><h2>개인정보 가명화 도구</h2><ul>
+<li><b>Microsoft Presidio</b>(오픈 소스): 텍스트에서 이름·연락처 같은 개인 식별 정보를 찾아 지우거나 바꾼다. 한국어 지원은 설정과 추가 모델이 필요하므로 결과를 반드시 사람이 확인한다</li>
+<li><b>수작업 치환표:</b> 소규모 자료라면 '실명 → 가명' 치환표를 따로 보관하고 AI에는 가명본만 준다. 치환표는 AI에 넣지 않는다</li>
+<li><b>국내 기준:</b> 개인정보보호위원회의 가명정보 처리 가이드라인을 기준으로 삼는다</li>
+</ul>
+<p>자동 가명화 도구는 놓치는 것이 있다. 특히 자유 서술 문장 속의 이름, 드문 질병명, 지역과 나이의 조합처럼 재식별 위험이 있는 정보는 사람이 다시 본다.</p></section>
+<section><h2>복사해 쓰는 프롬프트</h2><p class="meta">ChatGPT(OpenAI), Claude(Anthropic), Gemini(Google), Microsoft Copilot 등 어느 대화형 AI에도 그대로 쓸 수 있게 썼다. [ ] 안을 바꿔 쓴다.</p><div class="prompt"><div class="ph">역방향 확인<button class="copy">복사</button></div><pre>이 기록들을 분류한 결과에서, 가장 자주 나오는 것이 아니라 가장 드물거나 어느 범주에도 맞지 않는 기록을 모두 모아 줘. 각 기록이 왜 기존 범주에 맞지 않는지 한 줄씩 적어 줘.</pre></div><div class="prompt"><div class="ph">범주 되찾기<button class="copy">복사</button></div><pre>네가 붙인 범주 이름 대신, 각 범주에 속한 원문에서 사람들이 실제로 쓴 표현을 세 개씩 뽑아 줘. 범주 이름은 내가 다시 붙일게.</pre></div><div class="prompt"><div class="ph">맥락 팩 점검<button class="copy">복사</button></div><pre>첨부한 맥락 팩에서 근거 표시([관찰]·[기록]·[진술]·[추론]·[AI 생성])가 없는 항목, 날짜가 없는 항목, [AI 생성]만으로 뒷받침되는 주장을 찾아 줘.</pre></div></section>
+<section><h2>양식</h2><div class="chips"><a class="chip" href="../forms/context.html">맥락 팩</a></div></section>
+<section><h2>본문과 달라진 점</h2><p>첫 판(기준 시점 2026-12-19)이다. 이후 갱신에서 달라진 점을 이곳에 날짜와 함께 남긴다.</p></section>
+<section><h2>주의</h2><ul><li>프로젝트에 올린 문서라도 AI가 그 내용을 정확히 반영했는지는 따로 확인한다</li><li>가명 처리를 해도 조합으로 재식별될 수 있다. 의료·교육·공공 분야는 기관 규정을 먼저 본다</li><li>도구 기능은 제조사 발표·공식 문서·보도로 확인했다. 각 절차를 이 날짜에 직접 실행해 본 것은 아니므로 &#x27;실행 확인: 미확인&#x27;으로 표시한다(부록 E의 검증 원칙).</li></ul></section>
+<section class="keep"><h2>바뀌지 않는 것</h2><p>맥락은 많이 모으는 것이 아니라 고르고 표시하는 것이다.</p></section>
+<section><h2>참고 링크</h2><ul class="refs"><li><a href="https://github.com/microsoft/presidio" target="_blank" rel="noopener">Microsoft Presidio (GitHub)</a></li><li><a href="https://www.pipc.go.kr" target="_blank" rel="noopener">개인정보보호위원회</a></li></ul></section>
+<section><h2>본문 그림</h2><div class="figs"><figure><img loading="lazy" src="../assets/fig/fig7-1.png" alt="그림 7-1"><figcaption>그림 7-1 (본문 수록)</figcaption></figure><figure><img loading="lazy" src="../assets/fig/fig7-2.png" alt="그림 7-2"><figcaption>그림 7-2 (본문 수록)</figcaption></figure></div></section>
+<nav class="pn"><a href="06.html">← 6장 Q: 문제 정식화</a><a href="../index.html">흐름도</a><a href="08.html">8장 E: 협업과 위임 설계 →</a></nav></main>
+<footer><p>『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록 · 기준 시점 2026-12-19</p>
+<p>틀린 곳이나 달라진 절차를 발견하면 <a href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">날짜·도구·달라진 점</a>을 알려 주십시오. · <a href="https://github.com/seokhee5hs/QUEST" target="_blank" rel="noopener">GitHub</a></p></footer>
+<script>
+document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',()=>{
+ const t=b.parentElement.querySelector('pre').innerText;
+ navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}).catch(()=>{b.textContent='선택해 복사하세요'});
+}));
+</script>
+</body></html>

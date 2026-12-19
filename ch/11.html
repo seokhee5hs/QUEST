@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11장 외재화 — QUEST 웹 부록</title>
+<meta name="claude:search" content="『QUEST 문제해결법』 책의 웹 부록이다. 책 전체를 잇는 흐름도에서 각 장의 버전 노트로 들어가 도구별 절차, 복사해 쓰는 프롬프트, 인쇄용 양식을 본다. 흑백 위주의 책 부록형 문서 사이트다.">
+<meta name="description" content="사고용 그림과 보고용 그림. 질문 지도·맥락 캔버스·가정 지도.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="top"><a class="brand" href="../index.html"><span class="q">QUEST</span> 웹 부록</a><nav><a href="../index.html">흐름도</a><a href="../ch/01.html" class=on>장별 노트</a><a href="../forms/index.html">양식</a><a href="../personas.html">페르소나</a><a href="../about.html">갱신 원칙</a></nav></header>
+<main><div class="crumb"><a href="../index.html">흐름도</a> · 3부. 사고 도구 보이게 생각하기</div>
+<div class="chhead"><div><div class="chno">11장 <span class="stage">Q·U</span></div><h1>외재화</h1><p class="lead">사고용 그림과 보고용 그림. 질문 지도·맥락 캔버스·가정 지도.</p><p class="cq">지금 이 그림은 생각하기 위해 그리는가, 보여 주기 위해 그리는가?</p></div>
+<div class="qr"><img src="../assets/qr/ch11.png" alt="이 페이지의 QR 코드"><span>이 페이지</span></div></div>
+<div class="status"><div><b>기준 시점</b> 2026-12-19</div><div><b>도구별 절차</b> 공식 발표·문서로 확인 <span class="badge">실행 확인: 미확인</span></div><div><b>중립성</b> 같은 실습을 둘 이상의 도구로 보인다</div></div>
+<section class="vn"><h2>책의 버전 노트</h2><blockquote>협업 화이트보드와 다이어그램 생성 도구의 현황, AI에게 숨은 가정을 찾게 하는 프롬프트 예시, 손그림 사진을 디지털 지도로 옮기는 방법은 웹 부록에서 갱신한다.</blockquote><p><b>본문 연결</b> 11장의 세 지도와 &#x27;그리는 순서와 AI의 자리&#x27; 다섯 단계</p></section>
+<section><h2>협업 화이트보드와 다이어그램 생성 도구</h2><table><tr><th>종류</th><th>예</th><th>사고용/보고용</th></tr>
+<tr><td>협업 화이트보드</td><td>Miro, FigJam, Excalidraw</td><td>사고용에 맞다. 여러 사람이 포스트잇을 옮기는 인식적 행위가 일어난다</td></tr>
+<tr><td>글로 그리는 다이어그램</td><td>Mermaid, Graphviz, draw.io(diagrams.net)</td><td>둘 다. 수정 이력을 텍스트로 남기기 좋다</td></tr>
+<tr><td>AI 다이어그램 생성</td><td>대화형 AI의 다이어그램·이미지 생성, 화이트보드 도구의 AI 기능</td><td>보고용에 맞다. 사고용 초판 뒤에 쓴다</td></tr></table>
+<p>화이트보드 도구 안의 AI 기능은 '정리'와 '요약' 버튼으로 생각을 빨리 끝내게 만들 수 있다. 사고용 단계에서는 끈다.</p></section><section><h2>손그림 사진을 디지털 지도로 옮기기</h2><ol><li>화이트보드나 종이를 정면에서 밝게 찍는다. 휴대폰의 문서 스캔 기능을 쓰면 왜곡이 줄어든다</li>
+<li>이미지를 읽을 수 있는 대화형 AI에 사진을 주고 아래 '손그림 옮기기' 프롬프트로 표나 Mermaid 코드로 옮기게 한다</li>
+<li>결과를 원본 사진과 나란히 놓고 <b>빠진 포스트잇, 잘못 이어진 화살표, 여백에 있던 것</b>을 확인한다. 여백에 있던 것이 가장 자주 빠진다</li>
+<li>원본 사진을 날짜와 함께 보관한다. 디지털 판은 원본을 대신하지 않는다</li></ol></section>
+<section><h2>복사해 쓰는 프롬프트</h2><p class="meta">ChatGPT(OpenAI), Claude(Anthropic), Gemini(Google), Microsoft Copilot 등 어느 대화형 AI에도 그대로 쓸 수 있게 썼다. [ ] 안을 바꿔 쓴다.</p><div class="prompt"><div class="ph">숨은 가정 찾기<button class="copy">복사</button></div><pre>이 기획안이 성립하려면 참이어야 하는 것을 모두 들어 줘. 기획안에 명시된 것과 명시되지 않은 것을 나눠 적어 줘. 중요도나 근거의 강약은 판단하지 마. 배치는 내가 직접 할게.
+기획안: [여기에]</pre></div><div class="prompt"><div class="ph">손그림 옮기기<button class="copy">복사</button></div><pre>첨부한 사진은 손으로 그린 [질문 지도/가정 지도/맥락 캔버스]다. 보이는 글자와 연결을 그대로 Mermaid 코드(또는 표)로 옮겨 줘. 읽기 어려운 글자는 [판독 불가]로, 어디에 연결되는지 모호한 것은 [위치 불명]으로 표시하고, 네가 추측해서 채우지 마.</pre></div><div class="prompt"><div class="ph">내 그림 심문하기<button class="copy">복사</button></div><pre>이 그림에서 빠진 사람이나 구간은 무엇인가? 서로 모순되는 배치는? 이 틀에 들어가지 않는 것은? 세 질문에 각각 답해 줘.</pre></div></section>
+<section><h2>양식</h2><div class="chips"><a class="chip" href="../forms/maps.html">세 지도: 질문 지도 · 맥락 캔버스 · 가정 지도</a></div></section>
+<section><h2>본문과 달라진 점</h2><p>첫 판(기준 시점 2026-12-19)이다. 이후 갱신에서 달라진 점을 이곳에 날짜와 함께 남긴다.</p></section>
+<section><h2>주의</h2><ul><li>AI가 그린 깔끔한 지도는 생각이 끝났다는 느낌을 준다. 초판은 직접 거칠게 그린다</li><li>이미지 판독은 틀릴 수 있다. 원본 사진과 대조하는 단계를 건너뛰지 않는다</li><li>도구 기능은 제조사 발표·공식 문서·보도로 확인했다. 각 절차를 이 날짜에 직접 실행해 본 것은 아니므로 &#x27;실행 확인: 미확인&#x27;으로 표시한다(부록 E의 검증 원칙).</li></ul></section>
+<section class="keep"><h2>바뀌지 않는 것</h2><p>외재화의 가치는 완성된 그림이 아니라 그리는 과정의 인식적 행위에 있다.</p></section>
+
+<section><h2>본문 그림</h2><div class="figs"><figure><img loading="lazy" src="../assets/fig/fig11-1.png" alt="그림 11-1"><figcaption>그림 11-1 (본문 수록)</figcaption></figure><figure><img loading="lazy" src="../assets/fig/fig11-2.png" alt="그림 11-2"><figcaption>그림 11-2 (본문 수록)</figcaption></figure></div></section>
+<nav class="pn"><a href="10.html">← 10장 T: 실증과 전이</a><a href="../index.html">흐름도</a><a href="12.html">12장 데이터에게 질문하기 →</a></nav></main>
+<footer><p>『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록 · 기준 시점 2026-12-19</p>
+<p>틀린 곳이나 달라진 절차를 발견하면 <a href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">날짜·도구·달라진 점</a>을 알려 주십시오. · <a href="https://github.com/seokhee5hs/QUEST" target="_blank" rel="noopener">GitHub</a></p></footer>
+<script>
+document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',()=>{
+ const t=b.parentElement.querySelector('pre').innerText;
+ navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}).catch(()=>{b.textContent='선택해 복사하세요'});
+}));
+</script>
+</body></html>

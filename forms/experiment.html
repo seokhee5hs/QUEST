@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>실험 카드와 회고 양식 — QUEST 웹 부록</title>
+<meta name="claude:search" content="『QUEST 문제해결법』 책의 웹 부록이다. 책 전체를 잇는 흐름도에서 각 장의 버전 노트로 들어가 도구별 절차, 복사해 쓰는 프롬프트, 인쇄용 양식을 본다. 흑백 위주의 책 부록형 문서 사이트다.">
+<meta name="description" content="『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록: 각 장 버전 노트와 양식">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="top"><a class="brand" href="../index.html"><span class="q">QUEST</span> 웹 부록</a><nav><a href="../index.html">흐름도</a><a href="../ch/01.html">장별 노트</a><a href="../forms/index.html" class=on>양식</a><a href="../personas.html">페르소나</a><a href="../about.html">갱신 원칙</a></nav></header>
+<main><div class="crumb"><a href="index.html">양식</a> · 관련 장 <a href="../ch/10.html">10장</a></div>
+<h1>실험 카드와 회고 양식</h1>
+<div class="tools noprint"><button onclick="window.print()">인쇄 / PDF로 저장</button> <a class="btn" href="../assets/dl/experiment.md" download>마크다운 내려받기 (.md)</a></div>
+<p class="meta">기준 시점 2026-12-19 · 빈칸은 직접 채운다. 마크다운 파일은 문서·화이트보드 도구에 붙여 넣어 쓸 수 있다.</p>
+<h3>실험 카드</h3>
+<div class="tw"><table class="form"><tr><th>항목</th><th>적을 것</th><th>내용</th></tr><tr><td>가설</td><td>무엇이 참이라고 믿는가</td><td>&nbsp;</td></tr><tr><td>예측</td><td>가설이 맞다면 무엇이 관찰되어야 하는가(틀릴 수 있는 형태로)</td><td>&nbsp;</td></tr><tr><td>비교 기준</td><td>무엇과 견주는가</td><td>&nbsp;</td></tr><tr><td>핵심 지표와 짝 지표</td><td>재는 것, 그리고 그것만 좇을 때 나빠질 수 있는 것</td><td>&nbsp;</td></tr><tr><td>빠질 수 있는 사람</td><td>이 실험에서 응답하지 않거나 보이지 않을 사람</td><td>&nbsp;</td></tr><tr><td>기간과 중단 기준</td><td>언제까지, 어떤 일이 생기면 멈추는가</td><td>&nbsp;</td></tr><tr><td>되돌림 계획</td><td>실험을 거둘 때 원상태로 돌리는 방법</td><td>&nbsp;</td></tr></table></div>
+<h3>회고 양식</h3>
+<p>회고는 AI에게 먼저 쓰게 하지 않는다. 팀이 먼저 쓰고, AI에게는 정리와 빠진 관점만 맡긴다.</p>
+<div class="tw"><table class="form"><tr><th>질문</th><th>답</th></tr><tr><td>무엇을 기대했나</td><td>&nbsp;</td></tr><tr><td>실제로 무슨 일이 있었나</td><td>&nbsp;</td></tr><tr><td>왜 차이가 났나</td><td>&nbsp;</td></tr><tr><td>다음에 무엇을 할까</td><td>&nbsp;</td></tr><tr><td>옮길 원리(한 문장). 검증된 법칙인가, 작업 가설인가</td><td>&nbsp;</td></tr></table></div>
+<h3>귀환</h3>
+<ul><li>실행의 문제였다면 E로 돌아간다(단일 고리)</li><li>가정의 문제였다면 Q로 돌아간다(이중 고리)</li></ul></main>
+<footer><p>『QUEST 문제해결법 — AX 시대 전문가의 질문력』 웹 부록 · 기준 시점 2026-12-19</p>
+<p>틀린 곳이나 달라진 절차를 발견하면 <a href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">날짜·도구·달라진 점</a>을 알려 주십시오. · <a href="https://github.com/seokhee5hs/QUEST" target="_blank" rel="noopener">GitHub</a></p></footer>
+<script>
+document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',()=>{
+ const t=b.parentElement.querySelector('pre').innerText;
+ navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}).catch(()=>{b.textContent='선택해 복사하세요'});
+}));
+</script>
+</body></html>

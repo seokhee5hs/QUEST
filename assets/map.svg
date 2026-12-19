@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="이 책을 관통하는 흐름도" viewBox="0 0 3200 2060" font-family="Noto Sans KR, Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+<rect width="3200" height="2060" fill="#fff"/>
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="26" markerHeight="26" refX="23" refY="13" orient="auto"><path d="M0,2 L24,13 L0,24 z" fill="#333"/></marker><marker id="b" markerUnits="userSpaceOnUse" markerWidth="34" markerHeight="34" refX="30" refY="17" orient="auto"><path d="M0,3 L32,17 L0,31 z" fill="#111"/></marker></defs>
+<text x="60" y="100" font-size="50" font-weight="700" text-anchor="start" fill="#111">이 책을 관통하는 흐름</text>
+<text x="3140" y="100" font-size="30" font-weight="400" text-anchor="end" fill="#444">원리 → 방법 → 사고 도구 → 신뢰 → 적용 → 질문하는 인간</text>
+<a href="intro.html" class="nd">
+<rect x="60" y="140" width="620" height="80" rx="40" fill="#222" stroke="#222" stroke-width="1"/>
+<text x="370" y="192" font-size="28" font-weight="700" text-anchor="middle" fill="#fff">들어가며 · AI에게 묻기 '앞'과 '뒤'</text>
+</a>
+<line x1="370" y1="222" x2="370" y2="268" stroke="#333" stroke-width="3" marker-end="url(#a)"/>
+<rect x="60" y="270" width="620" height="1290" rx="20" fill="#fafafa" stroke="#999" stroke-width="2"/>
+<text x="88" y="322" font-size="34" font-weight="700" text-anchor="start" fill="#111">1부. 원리: 왜 다시 질문인가</text>
+<a href="ch/01.html" class="nd">
+<rect x="90" y="350" width="560" height="265" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="370.0" y="449.45" font-size="34" font-weight="700" text-anchor="middle" fill="#111">1장 답의 디플레이션</text>
+<text x="370.0" y="497.45" font-size="28" font-weight="400" text-anchor="middle" fill="#333">답은 싸지고</text>
+<text x="370.0" y="539.45" font-size="28" font-weight="400" text-anchor="middle" fill="#333">문제 정의·맥락·판단·책임은 비싸진다</text>
+</a>
+<line x1="370" y1="615" x2="370" y2="640" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<a href="ch/02.html" class="nd">
+<rect x="90" y="640" width="560" height="265" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="370.0" y="739.4499999999999" font-size="34" font-weight="700" text-anchor="middle" fill="#111">2장 문제를 다루는 사고의 계보</text>
+<text x="370.0" y="787.4499999999999" font-size="28" font-weight="400" text-anchor="middle" fill="#333">소크라테스 → 듀이 → 폴리아 → 쇤</text>
+<text x="370.0" y="829.4499999999999" font-size="28" font-weight="400" text-anchor="middle" fill="#333">문제는 주어지지 않고 구성된다</text>
+</a>
+<line x1="370" y1="905" x2="370" y2="930" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<a href="ch/03.html" class="nd">
+<rect x="90" y="930" width="560" height="265" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="370.0" y="1029.45" font-size="34" font-weight="700" text-anchor="middle" fill="#111">3장 질문의 반감기</text>
+<text x="370.0" y="1077.45" font-size="28" font-weight="400" text-anchor="middle" fill="#333">표면층의 팁은 빨리 낡고</text>
+<text x="370.0" y="1119.45" font-size="28" font-weight="400" text-anchor="middle" fill="#333">구조층·기반층은 오래 간다</text>
+</a>
+<line x1="370" y1="1195" x2="370" y2="1220" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<a href="ch/04.html" class="nd">
+<rect x="90" y="1220" width="560" height="265" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="370.0" y="1319.45" font-size="34" font-weight="700" text-anchor="middle" fill="#111">4장 인지 부채와 인지 증강</text>
+<text x="370.0" y="1367.45" font-size="28" font-weight="400" text-anchor="middle" fill="#333">맡기는 순서가 능력을 바꾼다</text>
+<text x="370.0" y="1409.45" font-size="28" font-weight="400" text-anchor="middle" fill="#333">생각 먼저 관문</text>
+</a>
+<rect x="710" y="270" width="840" height="1290" rx="20" fill="#fafafa" stroke="#999" stroke-width="2"/>
+<text x="738" y="322" font-size="34" font-weight="700" text-anchor="start" fill="#111">2부. 방법: QUEST</text>
+<a href="ch/05.html" class="nd">
+<rect x="740" y="350" width="780" height="210" rx="14" fill="#e6e6e6" stroke="#333" stroke-width="2"/>
+<text x="1130" y="408" font-size="32" font-weight="700" text-anchor="middle" fill="#111">5장 QUEST 개관</text>
+<text x="1130" y="458" font-size="26" font-weight="400" text-anchor="middle" fill="#333">세 원칙: 생각 먼저 관문 · 외재화 · 보정된 신뢰</text>
+<text x="1130" y="500" font-size="26" font-weight="700" text-anchor="middle" fill="#333">그 아래의 전제: 판단과 책임은 사람에게 남는다</text>
+</a>
+<line x1="680" y1="455" x2="738" y2="455" stroke="#333" stroke-width="3" marker-end="url(#a)"/>
+<text x="695" y="440" font-size="1" font-weight="400" text-anchor="middle" fill="#111"></text>
+<line x1="1227.7231163534534" y1="741.0" x2="1300.0919228131656" y2="793.5790155939701" stroke="#222" stroke-width="3.5" marker-end="url(#a)"/>
+<line x1="1377.9818087115823" y1="937.93015660314" x2="1321.824163313391" y2="1110.7656173316796" stroke="#222" stroke-width="3.5" marker-end="url(#a)"/>
+<line x1="1156.5187969033548" y1="1185.56984339686" x2="1107.4812030966452" y2="1185.56984339686" stroke="#222" stroke-width="3.5" marker-end="url(#a)"/>
+<line x1="939.4119046641089" y1="1114.56984339686" x2="883.2542592659174" y2="941.7343826683207" stroke="#222" stroke-width="3.5" marker-end="url(#a)"/>
+<path d="M 858.9488928558812 797.9301566031401 C 848.9488928558812 550.0, 870.0 630.0, 987.0 670.0" fill="none" stroke="#111" stroke-width="7" stroke-dasharray="18 10" marker-end="url(#b)"/>
+<text x="832.9488928558812" y="710.0" font-size="30" font-weight="700" text-anchor="end" fill="#111">이중 고리</text>
+<text x="832.9488928558812" y="750.0" font-size="28" font-weight="700" text-anchor="end" fill="#111">T → Q</text>
+<a href="ch/06.html" class="nd">
+<rect x="995.0" y="605.0" width="270" height="130" rx="16" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1041.0" y="686.0" font-size="52" font-weight="700" text-anchor="middle" fill="#111">Q</text>
+<text x="1158.0" y="660.0" font-size="26" font-weight="700" text-anchor="middle" fill="#555">6장</text>
+<text x="1158.0" y="700.0" font-size="26" font-weight="400" text-anchor="middle" fill="#111">문제 정식화</text>
+</a>
+<a href="ch/07.html" class="nd">
+<rect x="1266.0511071441188" y="801.93015660314" width="270" height="130" rx="16" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1312.0511071441188" y="882.93015660314" font-size="52" font-weight="700" text-anchor="middle" fill="#111">U</text>
+<text x="1429.0511071441188" y="856.93015660314" font-size="26" font-weight="700" text-anchor="middle" fill="#555">7장</text>
+<text x="1429.0511071441188" y="896.93015660314" font-size="26" font-weight="400" text-anchor="middle" fill="#111">맥락 구성</text>
+</a>
+<a href="ch/08.html" class="nd">
+<rect x="1162.5187969033548" y="1120.56984339686" width="270" height="130" rx="16" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1208.5187969033548" y="1201.56984339686" font-size="52" font-weight="700" text-anchor="middle" fill="#111">E</text>
+<text x="1325.5187969033548" y="1175.56984339686" font-size="26" font-weight="700" text-anchor="middle" fill="#555">8장</text>
+<text x="1325.5187969033548" y="1215.56984339686" font-size="26" font-weight="400" text-anchor="middle" fill="#111">협업과 위임 설계</text>
+</a>
+<a href="ch/09.html" class="nd">
+<rect x="827.4812030966452" y="1120.56984339686" width="270" height="130" rx="16" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="873.4812030966452" y="1201.56984339686" font-size="52" font-weight="700" text-anchor="middle" fill="#111">S</text>
+<text x="990.4812030966452" y="1175.56984339686" font-size="26" font-weight="700" text-anchor="middle" fill="#555">9장</text>
+<text x="990.4812030966452" y="1215.56984339686" font-size="26" font-weight="400" text-anchor="middle" fill="#111">종합과 심문</text>
+</a>
+<a href="ch/10.html" class="nd">
+<rect x="723.9488928558812" y="801.9301566031401" width="270" height="130" rx="16" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="769.9488928558812" y="882.9301566031401" font-size="52" font-weight="700" text-anchor="middle" fill="#111">T</text>
+<text x="886.9488928558812" y="856.9301566031401" font-size="26" font-weight="700" text-anchor="middle" fill="#555">10장</text>
+<text x="886.9488928558812" y="896.9301566031401" font-size="26" font-weight="400" text-anchor="middle" fill="#111">실증과 전이</text>
+</a>
+<clipPath id="c1"><circle cx="1130" cy="900" r="62"/></clipPath>
+<image href="assets/img/hanjisu.jpg" x="1068" y="838" width="124" height="124" clip-path="url(#c1)" preserveAspectRatio="xMidYMid slice"/>
+<circle cx="1130" cy="900" r="62" fill="none" stroke="#222" stroke-width="4"/>
+<text x="1130" y="1003" font-size="36" font-weight="700" text-anchor="middle" fill="#111">첫 바퀴</text>
+<text x="1130" y="1041" font-size="26" font-weight="400" text-anchor="middle" fill="#444">한지수 · 의료</text>
+<line x1="1130" y1="560" x2="1130" y2="601.0" stroke="#333" stroke-width="3" marker-end="url(#a)"/>
+<text x="1130" y="1300" font-size="26" font-weight="700" text-anchor="middle" fill="#444">한지수의 문제가 바뀐 길 (6장 → 10장)</text>
+<rect x="740" y="1325" width="220" height="110" rx="12" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="850.0" y="1390" font-size="25" font-weight="400" text-anchor="middle" fill="#222">대기 시간</text>
+<rect x="1000" y="1325" width="220" height="110" rx="12" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="1110.0" y="1370" font-size="25" font-weight="400" text-anchor="middle" fill="#222">호출 시점의</text>
+<text x="1110.0" y="1408" font-size="25" font-weight="400" text-anchor="middle" fill="#111">불확실성</text>
+<rect x="1260" y="1325" width="270" height="110" rx="12" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="1395.0" y="1370" font-size="25" font-weight="400" text-anchor="middle" fill="#222">시스템 안에서</text>
+<text x="1395.0" y="1408" font-size="25" font-weight="700" text-anchor="middle" fill="#111">보이지 않는다는 느낌</text>
+<line x1="962" y1="1380" x2="998" y2="1380" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="1222" y1="1380" x2="1258" y2="1380" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="1130" y="1500" font-size="24" font-weight="400" text-anchor="middle" fill="#666">관통 사례가 이후 모든 장의 기준점이 된다</text>
+<rect x="60" y="1610" width="1490" height="410" rx="20" fill="#fafafa" stroke="#999" stroke-width="2"/>
+<text x="88" y="1662" font-size="34" font-weight="700" text-anchor="start" fill="#111">다섯 AX 페르소나 · 장마다 번갈아 등장한다</text>
+<a href="personas.html#hanjisu" class="nd">
+<rect x="90" y="1690" width="270" height="305" rx="14" fill="#222" stroke="#333" stroke-width="2"/>
+<clipPath id="c2"><circle cx="225" cy="1790" r="82"/></clipPath>
+<image href="assets/img/hanjisu.jpg" x="143" y="1708" width="164" height="164" clip-path="url(#c2)" preserveAspectRatio="xMidYMid slice"/>
+<circle cx="225" cy="1790" r="82" fill="none" stroke="#fff" stroke-width="5"/>
+<text x="225" y="1925" font-size="34" font-weight="700" text-anchor="middle" fill="#fff">한지수</text>
+<text x="225" y="1970" font-size="25" font-weight="400" text-anchor="middle" fill="#ddd">의료 · 관통 사례</text>
+</a>
+<a href="personas.html#parkdohyun" class="nd">
+<rect x="380" y="1690" width="270" height="305" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<clipPath id="c3"><circle cx="515" cy="1790" r="82"/></clipPath>
+<image href="assets/img/parkdohyun.jpg" x="433" y="1708" width="164" height="164" clip-path="url(#c3)" preserveAspectRatio="xMidYMid slice"/>
+<circle cx="515" cy="1790" r="82" fill="none" stroke="#333" stroke-width="5"/>
+<text x="515" y="1925" font-size="34" font-weight="700" text-anchor="middle" fill="#111">박도현</text>
+<text x="515" y="1970" font-size="25" font-weight="400" text-anchor="middle" fill="#444">제조</text>
+</a>
+<a href="personas.html#yunseoyeon" class="nd">
+<rect x="670" y="1690" width="270" height="305" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<clipPath id="c4"><circle cx="805" cy="1790" r="82"/></clipPath>
+<image href="assets/img/yunseoyeon.jpg" x="723" y="1708" width="164" height="164" clip-path="url(#c4)" preserveAspectRatio="xMidYMid slice"/>
+<circle cx="805" cy="1790" r="82" fill="none" stroke="#333" stroke-width="5"/>
+<text x="805" y="1925" font-size="34" font-weight="700" text-anchor="middle" fill="#111">윤서연</text>
+<text x="805" y="1970" font-size="25" font-weight="400" text-anchor="middle" fill="#444">금융</text>
+</a>
+<a href="personas.html#jungminho" class="nd">
+<rect x="960" y="1690" width="270" height="305" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<clipPath id="c5"><circle cx="1095" cy="1790" r="82"/></clipPath>
+<image href="assets/img/jungminho.jpg" x="1013" y="1708" width="164" height="164" clip-path="url(#c5)" preserveAspectRatio="xMidYMid slice"/>
+<circle cx="1095" cy="1790" r="82" fill="none" stroke="#333" stroke-width="5"/>
+<text x="1095" y="1925" font-size="34" font-weight="700" text-anchor="middle" fill="#111">정민호</text>
+<text x="1095" y="1970" font-size="25" font-weight="400" text-anchor="middle" fill="#444">유통·물류</text>
+</a>
+<a href="personas.html#ohserin" class="nd">
+<rect x="1250" y="1690" width="270" height="305" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<clipPath id="c6"><circle cx="1385" cy="1790" r="82"/></clipPath>
+<image href="assets/img/ohserin.jpg" x="1303" y="1708" width="164" height="164" clip-path="url(#c6)" preserveAspectRatio="xMidYMid slice"/>
+<circle cx="1385" cy="1790" r="82" fill="none" stroke="#333" stroke-width="5"/>
+<text x="1385" y="1925" font-size="34" font-weight="700" text-anchor="middle" fill="#111">오세린</text>
+<text x="1385" y="1970" font-size="25" font-weight="400" text-anchor="middle" fill="#444">콘텐츠·미디어</text>
+</a>
+<path d="M 1540.0511071441188 846.93015660314 C 1600 806.93015660314, 1600 600, 1648 560" fill="none" stroke="#111" stroke-width="5" marker-end="url(#b)"/>
+<text x="2015" y="230" font-size="30" font-weight="700" text-anchor="middle" fill="#111">두 번째 바퀴 · 같은 다섯 단계를 깊게</text>
+<text x="2790" y="230" font-size="30" font-weight="700" text-anchor="middle" fill="#111">다시 현장으로 · 범위를 넓혀 적용</text>
+<rect x="1650" y="270" width="730" height="590" rx="20" fill="#fafafa" stroke="#999" stroke-width="2"/>
+<text x="1678" y="322" font-size="34" font-weight="700" text-anchor="start" fill="#111">3부. 사고 도구: 보이게 생각하기</text>
+<a href="ch/11.html" class="nd">
+<rect x="1680" y="350" width="670" height="235" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="2015.0" y="433.72499999999997" font-size="32" font-weight="700" text-anchor="middle" fill="#111">11장 외재화</text>
+<text x="2015.0" y="481.72499999999997" font-size="27" font-weight="400" text-anchor="middle" fill="#333">질문 지도 · 맥락 캔버스 · 가정 지도</text>
+<text x="2015.0" y="523.7249999999999" font-size="27" font-weight="400" text-anchor="middle" fill="#333">생각을 밖으로 꺼내 함께 고친다</text>
+<rect x="2244" y="364" width="92" height="40" rx="20" fill="#222" stroke="#222" stroke-width="1"/>
+<text x="2290.0" y="393" font-size="24" font-weight="700" text-anchor="middle" fill="#fff">Q·U</text>
+</a>
+<a href="ch/12.html" class="nd">
+<rect x="1680" y="605" width="670" height="235" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="2015.0" y="688.725" font-size="32" font-weight="700" text-anchor="middle" fill="#111">12장 데이터에게 질문하기</text>
+<text x="2015.0" y="736.725" font-size="27" font-weight="400" text-anchor="middle" fill="#333">데이터의 출생 · 갈림길의 정원</text>
+<text x="2015.0" y="778.725" font-size="27" font-weight="400" text-anchor="middle" fill="#333">평균이 감추는 것을 나눠 본다</text>
+<rect x="2244" y="619" width="92" height="40" rx="20" fill="#222" stroke="#222" stroke-width="1"/>
+<text x="2290.0" y="648" font-size="24" font-weight="700" text-anchor="middle" fill="#fff">U·S</text>
+</a>
+<line x1="2015" y1="860" x2="2015" y2="898" stroke="#333" stroke-width="3" marker-end="url(#a)"/>
+<rect x="1650" y="900" width="730" height="660" rx="20" fill="#fafafa" stroke="#999" stroke-width="2"/>
+<text x="1678" y="952" font-size="34" font-weight="700" text-anchor="start" fill="#111">4부. 신뢰: 불확실성과 함께 일하기</text>
+<a href="ch/13.html" class="nd">
+<rect x="1680" y="980" width="670" height="180" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="2015.0" y="1056.3500000000001" font-size="32" font-weight="700" text-anchor="middle" fill="#111">13장 할루시네이션의 구조</text>
+<text x="2015.0" y="1104.3500000000001" font-size="26" font-weight="400" text-anchor="middle" fill="#333">날조·왜곡·맥락 이탈·전제 수용, 위험 지도</text>
+<rect x="2284" y="994" width="52" height="40" rx="20" fill="#222" stroke="#222" stroke-width="1"/>
+<text x="2310.0" y="1023" font-size="24" font-weight="700" text-anchor="middle" fill="#fff">S</text>
+</a>
+<a href="ch/14.html" class="nd">
+<rect x="1680" y="1174" width="670" height="180" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="2015.0" y="1250.3500000000001" font-size="32" font-weight="700" text-anchor="middle" fill="#111">14장 검증 프로토콜</text>
+<text x="2015.0" y="1298.3500000000001" font-size="26" font-weight="400" text-anchor="middle" fill="#333">수평적 읽기, 위험도 기반 검증 매트릭스</text>
+<rect x="2284" y="1188" width="52" height="40" rx="20" fill="#222" stroke="#222" stroke-width="1"/>
+<text x="2310.0" y="1217" font-size="24" font-weight="700" text-anchor="middle" fill="#fff">S</text>
+</a>
+<a href="ch/15.html" class="nd">
+<rect x="1680" y="1368" width="670" height="180" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="2015.0" y="1444.3500000000001" font-size="32" font-weight="700" text-anchor="middle" fill="#111">15장 보정된 신뢰의 UX</text>
+<text x="2015.0" y="1492.3500000000001" font-size="26" font-weight="400" text-anchor="middle" fill="#333">과신도 불신도 아닌 신뢰, 다섯 설계 원칙</text>
+<rect x="2244" y="1382" width="92" height="40" rx="20" fill="#222" stroke="#222" stroke-width="1"/>
+<text x="2290.0" y="1411" font-size="24" font-weight="700" text-anchor="middle" fill="#fff">E·S</text>
+</a>
+<rect x="2430" y="270" width="710" height="910" rx="20" fill="#fafafa" stroke="#999" stroke-width="2"/>
+<text x="2458" y="322" font-size="34" font-weight="700" text-anchor="start" fill="#111">5부. 적용: AX, 질문 방식의 전환</text>
+<a href="ch/16.html" class="nd">
+<rect x="2605.0" y="350" width="420" height="186" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="2815.0" y="429.22499999999997" font-size="32" font-weight="700" text-anchor="middle" fill="#111">16장 일하는 방식</text>
+<text x="2815.0" y="477.22499999999997" font-size="27" font-weight="400" text-anchor="middle" fill="#333">개인과 팀 · AX의 세 깊이</text>
+</a>
+<line x1="2815" y1="536" x2="2815" y2="554" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<a href="ch/17.html" class="nd">
+<rect x="2565.0" y="556" width="500" height="186" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="2815.0" y="635.225" font-size="32" font-weight="700" text-anchor="middle" fill="#111">17장 제품과 서비스</text>
+<text x="2815.0" y="683.225" font-size="27" font-weight="400" text-anchor="middle" fill="#333">질문을 함께 만드는 제품</text>
+</a>
+<line x1="2815" y1="742" x2="2815" y2="760" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<a href="ch/18.html" class="nd">
+<rect x="2530.0" y="762" width="570" height="186" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="2815.0" y="841.225" font-size="32" font-weight="700" text-anchor="middle" fill="#111">18장 조직과 공공</text>
+<text x="2815.0" y="889.225" font-size="27" font-weight="400" text-anchor="middle" fill="#333">문화 · 구조 · 책임의 세 층</text>
+</a>
+<line x1="2815" y1="948" x2="2815" y2="966" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<a href="ch/19.html" class="nd">
+<rect x="2505.0" y="968" width="620" height="186" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="2815.0" y="1047.225" font-size="32" font-weight="700" text-anchor="middle" fill="#111">19장 대학과 전공</text>
+<text x="2815.0" y="1095.225" font-size="27" font-weight="400" text-anchor="middle" fill="#333">전공마다 다른 좋은 질문</text>
+</a>
+<line x1="2470" y1="360" x2="2470" y2="1150" stroke="#555" stroke-width="4" marker-end="url(#a)"/>
+<text x="2452" y="760" font-size="24" text-anchor="middle" transform="rotate(-90 2452 760)" fill="#555">범위가 넓어진다</text>
+<line x1="2380" y1="1060" x2="2428" y2="1060" stroke="#333" stroke-width="3" marker-end="url(#a)"/>
+<line x1="2815" y1="1180" x2="2815" y2="1218" stroke="#333" stroke-width="3" marker-end="url(#a)"/>
+<a href="epilogue.html" class="nd">
+<rect x="2430" y="1220" width="710" height="340" rx="20" fill="#222" stroke="#222" stroke-width="1"/>
+<text x="2785" y="1288" font-size="36" font-weight="700" text-anchor="middle" fill="#fff">에필로그 · 질문하는 인간</text>
+<text x="2785" y="1350" font-size="27" font-weight="400" text-anchor="middle" fill="#ddd">무엇을 물을지 정하기</text>
+<text x="2785" y="1392" font-size="27" font-weight="400" text-anchor="middle" fill="#ddd">모름을 견디기 · 책임지기</text>
+<text x="2785" y="1480" font-size="33" font-weight="700" text-anchor="middle" fill="#fff">“나는 지금 무엇을 묻고 있는가?”</text>
+</a>
+<rect x="1650" y="1610" width="1490" height="410" rx="20" fill="#fafafa" stroke="#999" stroke-width="2"/>
+<text x="1678" y="1662" font-size="34" font-weight="700" text-anchor="start" fill="#111">부록 · 본문의 양식을 꺼내 쓰는 도구</text>
+<a href="forms/A.html" class="nd">
+<rect x="1680" y="1690" width="226" height="305" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="1793" y="1815" font-size="60" font-weight="700" text-anchor="middle" fill="#111">A</text>
+<text x="1793" y="1900" font-size="24" font-weight="400" text-anchor="middle" fill="#333">QUEST 캔버스</text>
+</a>
+<a href="forms/B.html" class="nd">
+<rect x="1922" y="1690" width="226" height="305" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="2035" y="1815" font-size="60" font-weight="700" text-anchor="middle" fill="#111">B</text>
+<text x="2035" y="1900" font-size="24" font-weight="400" text-anchor="middle" fill="#333">질문 품질 루브릭</text>
+</a>
+<a href="forms/C.html" class="nd">
+<rect x="2164" y="1690" width="226" height="305" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="2277" y="1815" font-size="60" font-weight="700" text-anchor="middle" fill="#111">C</text>
+<text x="2277" y="1900" font-size="24" font-weight="400" text-anchor="middle" fill="#333">검증 체크리스트</text>
+</a>
+<a href="forms/D.html" class="nd">
+<rect x="2406" y="1690" width="226" height="305" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="2519" y="1815" font-size="60" font-weight="700" text-anchor="middle" fill="#111">D</text>
+<text x="2519" y="1900" font-size="24" font-weight="400" text-anchor="middle" fill="#333">전공별 적용 카드</text>
+</a>
+<a href="about.html" class="nd">
+<rect x="2648" y="1690" width="226" height="305" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="2761" y="1815" font-size="60" font-weight="700" text-anchor="middle" fill="#111">E</text>
+<text x="2761" y="1900" font-size="24" font-weight="400" text-anchor="middle" fill="#333">버전 노트</text>
+</a>
+<a href="about.html#people" class="nd">
+<rect x="2890" y="1690" width="226" height="305" rx="14" fill="#f3f3f3" stroke="#333" stroke-width="2"/>
+<text x="3003" y="1815" font-size="60" font-weight="700" text-anchor="middle" fill="#111">F</text>
+<text x="3003" y="1900" font-size="24" font-weight="400" text-anchor="middle" fill="#333">인물 해설</text>
+</a>
+</svg>
