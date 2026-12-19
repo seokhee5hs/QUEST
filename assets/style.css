@@ -63,6 +63,6 @@ figcaption{font-size:13.5px;color:var(--sub);text-align:center}
 .persona img{width:280px;max-width:42%;border-radius:10px;border:1px solid var(--line)}
 .persona h2{border:0;margin-top:0;padding-top:0}
 footer{border-top:1px solid var(--line);color:var(--sub);font-size:14px;padding:18px 24px 30px;text-align:center}
-footer p{margin:4px 0}
+footer p{margin:4px 0}footer .copy{color:#222;font-weight:500}
 @media (max-width:640px){body{font-size:16px}h1{font-size:27px}.chhead{flex-direction:column}.qr{display:none}.persona{flex-direction:column}.persona img{max-width:100%}main{padding:20px 16px 40px}}
 @media print{header.top,footer,.noprint,.pn,.qr,button{display:none!important}main{max-width:none;padding:0}body{font-size:12pt}h2{break-after:avoid}table{break-inside:auto}tr{break-inside:avoid}a{color:#000;text-decoration:none}}
