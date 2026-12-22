@@ -99,7 +99,7 @@ footer p{margin:4px 0}footer .copy{color:#222;font-weight:500}
 <tr><td>실험 데이터 분석</td><td>코드를 실행하는 분석 기능(<a href="12.html">12장</a> 노트)</td><td>계산 코드를 보여 주는가, 원자료와 행 수가 맞는가</td></tr>
 <tr><td>회고 정리</td><td>대화형 AI</td><td>회고는 AI에게 먼저 쓰게 하지 않는다. 팀이 먼저 쓴 뒤 정리와 빠진 관점만 맡긴다</td></tr></table></section>
 <section><h2>복사해 쓰는 프롬프트</h2><p class="meta">ChatGPT(OpenAI), Claude(Anthropic), Gemini(Google), Microsoft Copilot 등 어느 대화형 AI에도 그대로 쓸 수 있게 썼다. [ ] 안을 바꿔 쓴다.</p><div class="prompt"><div class="ph">실험 카드 검토<button class="copy">복사</button></div><pre>첨부한 실험 카드를 검토해 줘. 다음을 순서대로 확인하고 빈칸이나 약점만 지적해 줘: 예측이 반증 가능한가 / 비교 기준이 있는가 / 핵심 지표에 짝 지표가 있는가 / 빠질 수 있는 사람이 누구인가 / 중단 기준과 되돌림 계획이 있는가.</pre></div><div class="prompt"><div class="ph">짝 지표 찾기<button class="copy">복사</button></div><pre>이 핵심 지표만 보고 최적화하면 무엇이 나빠질 수 있는지 다섯 가지 들어 줘(굿하트의 법칙). 그중 함께 측정할 짝 지표 후보를 두 개 제안해 줘.</pre></div><div class="prompt"><div class="ph">회고 보조(팀이 먼저 쓴 뒤)<button class="copy">복사</button></div><pre>아래는 우리 팀이 쓴 회고다(무엇을 기대했나 / 실제로 무슨 일이 있었나 / 왜 차이가 났나 / 다음에 무엇을 할까). 내용을 바꾸지 말고, 빠져 보이는 관점과 &#x27;옮길 원리&#x27;로 정리할 수 있는 문장 후보만 제안해 줘.</pre></div></section>
-<section><h2>양식</h2><div class="chips"><a class="chip" href="../forms/experiment.html">실험 카드와 회고 양식</a></div></section>
+<section><h2>양식</h2><div class="chips"><a class="chip" href="../forms/experiment.html">실험 카드와 회고 양식</a><a class="chip" href="../forms/skills.html#quest-t-experiment">스킬: 실험 카드와 회고</a></div></section>
 <section><h2>본문과 달라진 점</h2><p>첫 판(기준 시점 2026-12-19)이다. 이후 갱신에서 달라진 점을 이곳에 날짜와 함께 남긴다.</p></section>
 <section><h2>주의</h2><ul><li>결과가 좋았다고 가설이 맞은 것은 아니다. 10장의 장면처럼 결과가 좋았는데 틀린 실험이 있다</li><li>탐색에서 나온 발견은 결론이 아니라 다음 실험의 가설이다(12장)</li><li>도구 기능은 제조사 발표·공식 문서·보도로 확인했다. 각 절차를 이 날짜에 직접 실행해 본 것은 아니므로 &#x27;실행 확인: 미확인&#x27;으로 표시한다(부록 E의 검증 원칙).</li></ul></section>
 <section class="keep"><h2>바뀌지 않는 것</h2><p>판단은 가설이고, 실험은 그 가설이 틀릴 기회를 주는 일이다.</p></section>
@@ -111,7 +111,7 @@ footer p{margin:4px 0}footer .copy{color:#222;font-weight:500}
 <p>틀린 곳이나 달라진 절차를 발견하면 <a href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">날짜·도구·달라진 점</a>을 알려 주십시오. · <a href="https://github.com/seokhee5hs/QUEST" target="_blank" rel="noopener">GitHub</a></p></footer>
 <script>
 document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',()=>{
- const t=b.parentElement.querySelector('pre').innerText;
+ const t=b.closest('.prompt').querySelector('pre').innerText;
  navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}).catch(()=>{b.textContent='선택해 복사하세요'});
 }));
 </script>

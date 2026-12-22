@@ -103,7 +103,7 @@ footer p{margin:4px 0}footer .copy{color:#222;font-weight:500}
 <section><h2>복사해 쓰는 프롬프트</h2><p class="meta">ChatGPT(OpenAI), Claude(Anthropic), Gemini(Google), Microsoft Copilot 등 어느 대화형 AI에도 그대로 쓸 수 있게 썼다. [ ] 안을 바꿔 쓴다.</p><div class="prompt"><div class="ph">해체자<button class="copy">복사</button></div><pre>내 문제 진술을 단어 단위로 해체해 줘. 해법이나 원인이 미리 들어 있는 단어, 범위가 모호한 단어, 확인되지 않은 가정을 담은 단어를 표시하고 각각 왜 문제인지 한 줄로 설명해 줘.
 문제 진술: [여기에]</pre></div><div class="prompt"><div class="ph">반례 생성기<button class="copy">복사</button></div><pre>이 문제 진술이 틀렸음을 보여 줄 수 있는 현실의 사례나 상황을 다섯 가지 상상해 줘. 각 반례가 진술의 어느 부분을 흔드는지 표시해 줘.</pre></div><div class="prompt"><div class="ph">관점 전환기<button class="copy">복사</button></div><pre>이 문제를 [이해관계자 A], [이해관계자 B], [가장 목소리가 작은 사람]의 관점에서 각각 한 문장으로 다시 써 줘.</pre></div><div class="prompt"><div class="ph">질문자<button class="copy">복사</button></div><pre>내 문제에 바로 답하지 말고, 질문 품질 루브릭의 여섯 기준(해법 중립성, 범위, 가정 노출, 성공 기준, 이해관계자, 실행 가능성) 가운데 가장 약해 보이는 기준 하나에 대해 나에게 질문해 줘.</pre></div><div class="prompt"><div class="ph">질문 지도 초안(Mermaid)<button class="copy">복사</button></div><pre>아래 핵심 질문을 가운데 두고 하위 질문과 선행 질문을 Mermaid mindmap 문법으로 그려 줘. 확인되지 않은 가정에 기대는 질문에는 끝에 (?)를 붙여 줘.
 핵심 질문: [여기에]</pre></div></section>
-<section><h2>양식</h2><div class="chips"><a class="chip" href="../forms/B.html">부록 B. 질문 품질 루브릭</a></div></section>
+<section><h2>양식</h2><div class="chips"><a class="chip" href="../forms/B.html">부록 B. 질문 품질 루브릭</a><a class="chip" href="../forms/skills.html#quest-q-unpack">스킬: 지시 해체</a></div></section>
 <section><h2>본문과 달라진 점</h2><p>첫 판(기준 시점 2026-12-19)이다. 이후 갱신에서 달라진 점을 이곳에 날짜와 함께 남긴다.</p></section>
 <section><h2>주의</h2><ul><li>AI가 제안한 재정의 후보 가운데 무엇을 고를지는 가치의 문제다. 선택은 사람이 한다</li><li>질문 지도를 AI가 그리게 하면 보고용 그림이 된다. 초판은 직접 그린다(11장)</li><li>도구 기능은 제조사 발표·공식 문서·보도로 확인했다. 각 절차를 이 날짜에 직접 실행해 본 것은 아니므로 &#x27;실행 확인: 미확인&#x27;으로 표시한다(부록 E의 검증 원칙).</li></ul></section>
 <section class="keep"><h2>바뀌지 않는 것</h2><p>첫 질문은 대개 해결책을 품고 있다.</p></section>
@@ -115,7 +115,7 @@ footer p{margin:4px 0}footer .copy{color:#222;font-weight:500}
 <p>틀린 곳이나 달라진 절차를 발견하면 <a href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">날짜·도구·달라진 점</a>을 알려 주십시오. · <a href="https://github.com/seokhee5hs/QUEST" target="_blank" rel="noopener">GitHub</a></p></footer>
 <script>
 document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',()=>{
- const t=b.parentElement.querySelector('pre').innerText;
+ const t=b.closest('.prompt').querySelector('pre').innerText;
  navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}).catch(()=>{b.textContent='선택해 복사하세요'});
 }));
 </script>

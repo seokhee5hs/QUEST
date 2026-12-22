@@ -118,7 +118,7 @@ footer p{margin:4px 0}footer .copy{color:#222;font-weight:500}
 <p>틀린 곳이나 달라진 절차를 발견하면 <a href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">날짜·도구·달라진 점</a>을 알려 주십시오. · <a href="https://github.com/seokhee5hs/QUEST" target="_blank" rel="noopener">GitHub</a></p></footer>
 <script>
 document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',()=>{
- const t=b.parentElement.querySelector('pre').innerText;
+ const t=b.closest('.prompt').querySelector('pre').innerText;
  navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}).catch(()=>{b.textContent='선택해 복사하세요'});
 }));
 </script>

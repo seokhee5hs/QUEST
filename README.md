@@ -4,7 +4,7 @@
 
 - 사이트: https://seokhee5hs.github.io/QUEST/
 - 기준 시점: 2026-12-19
-- 구성: `index.html`(흐름도), `ch/01~19.html`(장별 노트), `forms/`(양식, 인쇄·.md 내려받기), `assets/qr/`(장별 QR 코드)
+- 구성: `index.html`(흐름도), `ch/01~19.html`(장별 노트), `forms/`(양식, 인쇄·.md 내려받기. `skills.html`은 부록 G), `assets/skills/`(스킬 파일), `assets/qr/`(장별 QR 코드)
 
 ## 갱신 원칙(부록 E)
 

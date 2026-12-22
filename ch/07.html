@@ -112,7 +112,7 @@ footer p{margin:4px 0}footer .copy{color:#222;font-weight:500}
 </ul>
 <p>자동 가명화 도구는 놓치는 것이 있다. 특히 자유 서술 문장 속의 이름, 드문 질병명, 지역과 나이의 조합처럼 재식별 위험이 있는 정보는 사람이 다시 본다.</p></section>
 <section><h2>복사해 쓰는 프롬프트</h2><p class="meta">ChatGPT(OpenAI), Claude(Anthropic), Gemini(Google), Microsoft Copilot 등 어느 대화형 AI에도 그대로 쓸 수 있게 썼다. [ ] 안을 바꿔 쓴다.</p><div class="prompt"><div class="ph">역방향 확인<button class="copy">복사</button></div><pre>이 기록들을 분류한 결과에서, 가장 자주 나오는 것이 아니라 가장 드물거나 어느 범주에도 맞지 않는 기록을 모두 모아 줘. 각 기록이 왜 기존 범주에 맞지 않는지 한 줄씩 적어 줘.</pre></div><div class="prompt"><div class="ph">범주 되찾기<button class="copy">복사</button></div><pre>네가 붙인 범주 이름 대신, 각 범주에 속한 원문에서 사람들이 실제로 쓴 표현을 세 개씩 뽑아 줘. 범주 이름은 내가 다시 붙일게.</pre></div><div class="prompt"><div class="ph">맥락 팩 점검<button class="copy">복사</button></div><pre>첨부한 맥락 팩에서 근거 표시([관찰]·[기록]·[진술]·[추론]·[AI 생성])가 없는 항목, 날짜가 없는 항목, [AI 생성]만으로 뒷받침되는 주장을 찾아 줘.</pre></div></section>
-<section><h2>양식</h2><div class="chips"><a class="chip" href="../forms/context.html">맥락 팩</a></div></section>
+<section><h2>양식</h2><div class="chips"><a class="chip" href="../forms/context.html">맥락 팩</a><a class="chip" href="../forms/skills.html#quest-u-context-pack">스킬: 맥락 팩 만들기</a></div></section>
 <section><h2>본문과 달라진 점</h2><p>첫 판(기준 시점 2026-12-19)이다. 이후 갱신에서 달라진 점을 이곳에 날짜와 함께 남긴다.</p></section>
 <section><h2>주의</h2><ul><li>프로젝트에 올린 문서라도 AI가 그 내용을 정확히 반영했는지는 따로 확인한다</li><li>가명 처리를 해도 조합으로 재식별될 수 있다. 의료·교육·공공 분야는 기관 규정을 먼저 본다</li><li>도구 기능은 제조사 발표·공식 문서·보도로 확인했다. 각 절차를 이 날짜에 직접 실행해 본 것은 아니므로 &#x27;실행 확인: 미확인&#x27;으로 표시한다(부록 E의 검증 원칙).</li></ul></section>
 <section class="keep"><h2>바뀌지 않는 것</h2><p>맥락은 많이 모으는 것이 아니라 고르고 표시하는 것이다.</p></section>
@@ -124,7 +124,7 @@ footer p{margin:4px 0}footer .copy{color:#222;font-weight:500}
 <p>틀린 곳이나 달라진 절차를 발견하면 <a href="https://github.com/seokhee5hs/QUEST/issues/new" target="_blank" rel="noopener">날짜·도구·달라진 점</a>을 알려 주십시오. · <a href="https://github.com/seokhee5hs/QUEST" target="_blank" rel="noopener">GitHub</a></p></footer>
 <script>
 document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',()=>{
- const t=b.parentElement.querySelector('pre').innerText;
+ const t=b.closest('.prompt').querySelector('pre').innerText;
  navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}).catch(()=>{b.textContent='선택해 복사하세요'});
 }));
 </script>
